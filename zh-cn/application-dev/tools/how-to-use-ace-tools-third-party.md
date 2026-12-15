@@ -1,11 +1,12 @@
 # ArkUI-X 三方件（HAR）开发与集成指导
 
-> 本文档介绍 ArkUI-X 三方件（HAR）的开发与集成全流程，涵盖以下内容：
+本文档介绍 ArkUI-X 三方件（HAR）的开发与集成全流程，涵盖以下内容：
+> 方案优势：ArkUI-X 三方件（HAR）支持一套代码与插件包在 HarmonyOS、Android、iOS 三端复用；package 形态零原生依赖、三端零成本，ffi/plugin 形态可封装原生能力实现跨平台共享，帮助开发者降低多端开发与维护成本。
 > - 三方件类型选型（`package` / `ffi` / `plugin`）与平台配置
 > - 使用 `ace create` 创建三方件工程
 > - 使用 `ace build plugin` 构建 HAR 插件包
 > - 使用 `ace install` 将 HAR 集成到消费工程
-> - 跨平台宿主工程导入并调用三方件方法
+> - 跨平台消费工程导入并调用三方件方法
 > - 单平台插件包跨端导入白屏的已知问题与规避
 > - 已集成插件包的手动卸载方法
 
@@ -104,6 +105,7 @@ ace run ios      # iOS 真机/模拟器（需先完成 iOS 签名配置）
 cd my_ffi_both
 ace build plugin
 ```
+构建流程：ace build plugin 先由 hvigor 构建 HAR 并编译原生 .so，随后自动发现 HAR 模块并识别插件类型，再分别打包 Android AAR（剔除与 ArkUI-X 运行时重复的 libarkui_android.so）和 iOS xcframework，最终合并为跨平台 HAR。
 
 执行过程（核心输出）：
 ```
@@ -260,7 +262,7 @@ E Ace: Failed to create reference for global.requireNapi
 
 ### 规避
 
-**方案一（推荐）：优先使用支持多平台的插件包
+**方案一（推荐）：优先使用支持多平台的插件包**
 
 **方案二：按平台选择性导入**
 
@@ -281,22 +283,22 @@ E Ace: Failed to create reference for global.requireNapi
 
 `ace` 没有移除消费工程已集成的 HAR 插件包的命令。移除一个已集成插件包需手动删除以下内容（以 my_ffi_bothlib 插件包为例）：
 
-### 9.1 三方件本体
+### 9.1 删除三方件本体
 - 删除 `.arkui-x/plugins/my_ffi_bothlib/`（整目录，含 `.so`/aar/xcframework）
 
-### 9.2 oh_modules 符号链接
+### 9.2 删除 oh_modules 符号链接
 - 删除 `entry/oh_modules/my_ffi_bothlib`（符号链接）
 - 如根目录 `oh_modules/my_ffi_bothlib` 也存在，一并删除
 
-### 9.3 依赖声明
+### 9.3 删除依赖声明
 - `entry/oh-package.json5`：删除 `"my_ffi_bothlib": "file:../.arkui-x/plugins/my_ffi_bothlib"` 这一行
 - 删除 `entry/oh-package-lock.json5` 与根 `oh-package-lock.json5`（或重新执行 `ohpm install` 让其重新生成）
 
-### 9.4 Android 侧
+### 9.4 清理 Android 侧产物
 - `.arkui-x/android/app/build.gradle`：删除 `implementation files('libs/my_ffi_bothlib-release.aar')` 这一行
 - 删除 `.arkui-x/android/app/libs/my_ffi_bothlib-release.aar`
 
-### 9.5 iOS 侧
+### 9.5 清理 iOS 侧产物
 - 删除 `.arkui-x/ios/frameworks/my_ffi_bothlib.xcframework/`（整目录）
 - `.arkui-x/ios/app.xcodeproj/project.pbxproj`：删除该 framework 的引用行（搜索 `my_ffi_bothlib` 关键字，移除 `PBXFileReference` / `PBXBuildFile` / `Frameworks` build phase 中的相关条目）
 
