@@ -34,8 +34,6 @@ import window from '@ohos.window';
 
 状态栏、三键导航栏的属性。在设置窗口级状态栏、三键导航栏属性时使用。
 
-**原子化服务API：** 从API version 20开始，该接口支持在原子化服务中使用。
-
 | 名称                                   | 类型 |  必填 | 说明                                                         |
 | -------------------------------------- | -------- | ---- | ------------------------------------------------------------ |
 | statusBarColor                        | string   |  否   | 状态栏背景颜色(iOS中不支持)，为十六进制RGB或ARGB颜色，不区分大小写，例如`'#00FF00'`或`'#FF00FF00'`。默认值：`'#66000000'`。 <br> **系统能力：** SystemCapability.WindowManager.WindowManager.Core|
@@ -105,8 +103,6 @@ import window from '@ohos.window';
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
 
-**原子化服务API：** 从API version 20开始，该接口支持在原子化服务中使用。
-
 | 名称       | 类型      | 可读 | 可写 | 说明               |
 | ---------- | ------------- | ---- | ---- | ------------------ |
 | type   | [AvoidAreaType](#avoidareatype7) | 是   | 是   | 系统规避区变化后返回的规避区域类型。 |
@@ -125,8 +121,6 @@ import window from '@ohos.window';
 ## WindowStatusType<sup>20+</sup>
 
 窗口模式枚举。
-
-**原子化服务API：** 从API version 20开始，该接口支持在原子化服务中使用。
 
 **系统能力：** SystemCapability.Window.SessionManager
 
@@ -1133,8 +1127,6 @@ setWindowSystemBarProperties(systemBarProperties: SystemBarProperties): Promise&
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
 
-**原子化服务API：** 从API version 20开始，该接口支持在原子化服务中使用。
-
 **参数：**
 
 | 参数名              | 类型                                        | 必填 | 说明                   |
@@ -1611,8 +1603,6 @@ on(type:  'windowStatusChange', callback: Callback&lt;WindowStatusType&gt;): voi
 
 开启窗口模式变化的监听，当窗口windowStatus发生变化时进行通知（此时窗口属性可能还没有更新，当前仅支持iOS，Android 暂不支持）。
 
-**原子化服务API：** 从API version 20开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.Window.SessionManager
 
 **参数：**
@@ -1648,8 +1638,6 @@ try {
 off(type: 'windowStatusChange', callback?: Callback&lt;WindowStatusType&gt;): void
 
 关闭窗口模式变化的监听(当前仅支持iOS，Android 暂不支持)。
-
-**原子化服务API：** 从API version 20开始，该接口支持在原子化服务中使用。
 
 **系统能力：** SystemCapability.Window.SessionManager
 
@@ -1727,8 +1715,6 @@ on(type:  'windowSizeChange', callback: Callback&lt;Size&gt;): void
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
 
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
-
 **参数：**
 
 | 参数名   | 类型                           | 必填 | 说明                                                     |
@@ -1763,8 +1749,6 @@ off(type: 'windowSizeChange', callback?: Callback&lt;Size&gt;): void
 关闭窗口尺寸变化的监听。
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
-
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
 
 **参数：**
 
@@ -1821,8 +1805,6 @@ on(type: 'avoidAreaChange', callback: Callback&lt;AvoidAreaOptions&gt;): void
 <br/>- APP目录下build.gradle中增加androidx库依赖
 <br/>-- implementation "androidx.core:core:1.8.0"
 
-**原子化服务API：** 从API version 20开始，该接口支持在原子化服务中使用。
-
 **参数：**
 
 | 参数名   | 类型                              | 必填 | 说明                                  |
@@ -1871,8 +1853,6 @@ off(type: 'avoidAreaChange', callback?: Callback&lt;AvoidAreaOptions&gt;): void
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
 
-**原子化服务API：** 从API version 20开始，该接口支持在原子化服务中使用。
-
 **参数：**
 
 | 参数名   | 类型                              | 必填 | 说明                                |
@@ -1915,9 +1895,7 @@ on(type: 'keyboardHeightChange', callback: Callback&lt;number&gt;): void
 
 开启固定态软键盘高度变化的监听。当软键盘从本窗口唤出且与窗口有重叠区域时，通知键盘高度变化。
 
-**起始版本：** 26.1.0。
-
-**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+**起始版本：** 26.0.1。
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
 
@@ -1956,9 +1934,7 @@ off(type: 'keyboardHeightChange', callback?: Callback&lt;number&gt;): void
 
 关闭固定态软键盘高度变化的监听，使应用程序不再接收键盘高度变化的通知。
 
-**起始版本：** 26.1.0。
-
-**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+**起始版本：** 26.0.1。
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
 
@@ -2194,8 +2170,6 @@ setWindowPrivacyMode(isPrivacyMode: boolean, callback: AsyncCallback&lt;void&gt;
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
 
-**原子化服务API：** 从API version 20开始，该接口支持在原子化服务中使用。
-
 **需要权限：** ohos.permission.PRIVACY_WINDOW
 
 **参数：**
@@ -2243,8 +2217,6 @@ setWindowPrivacyMode(isPrivacyMode: boolean): Promise&lt;void&gt;
 子窗口暂不支持单独设置隐私模式，子窗口设置无效果。在iOS中需要在先重写[supportWindowPrivacyMode](../arkui-for-ios/StageViewController.md)，并将返回值改为true。
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
-
-**原子化服务API：** 从API version 20开始，该接口支持在原子化服务中使用。
 
 **需要权限：** ohos.permission.PRIVACY_WINDOW
 
@@ -3044,8 +3016,6 @@ loadContentByName(name: string, storage: LocalStorage, callback: AsyncCallback&l
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
 
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
-
 **参数：**
 
 | 参数名   | 类型                                                    | 必填 | 说明                                                         |
@@ -3128,8 +3098,6 @@ loadContentByName(name: string, callback: AsyncCallback&lt;void&gt;): void
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
 
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
-
 **参数：**
 
 | 参数名   | 类型                      | 必填 | 说明             |
@@ -3207,8 +3175,6 @@ loadContentByName(name: string, storage?: LocalStorage): Promise&lt;void&gt;;
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
-
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
 
 **参数：**
 
@@ -3289,8 +3255,6 @@ loadContentByName(name: string, storage: LocalStorage, callback: AsyncCallback&l
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
 
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
-
 **参数：**
 
 | 参数名   | 类型                                                    | 必填 | 说明                                                         |
@@ -3373,8 +3337,6 @@ loadContentByName(name: string, callback: AsyncCallback&lt;void&gt;): void
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
 
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
-
 **参数：**
 
 | 参数名   | 类型                      | 必填 | 说明             |
@@ -3452,8 +3414,6 @@ loadContentByName(name: string, storage?: LocalStorage): Promise&lt;void&gt;;
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 **系统能力：** SystemCapability.WindowManager.WindowManager.Core
-
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
 
 **参数：**
 
