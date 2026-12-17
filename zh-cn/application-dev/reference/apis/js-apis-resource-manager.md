@@ -180,7 +180,7 @@ try {
 
 > **说明：**
 >
-> - ResourceManager涉及到的方法，仅限基于TS扩展的声明式开发范式使用。
+> - ResourceManager涉及的方法，仅限基于TS扩展的声明式开发范式使用。
 >
 > - 资源文件在工程的resources目录中定义，id可通过$r(资源地址).id的方式获取，例如$r('app.string.test').id。
 

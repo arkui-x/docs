@@ -1030,7 +1030,7 @@ TCPSocket连接。在调用TCPSocket的方法前，需要先通过socket.constru
 
 bind(address: NetAddress, callback: AsyncCallback\<void\>): void
 
-绑定IP地址和端口，端口可以指定为0由系统随机分配或指定为其它非0端口。使用callback方法作为异步方法。
+绑定IP地址和端口，端口可以指定为0由系统随机分配或指定为其他非0端口。使用callback方法作为异步方法。
 
 > **说明：**
 > bind方法如果因为端口冲突而执行失败，则会由系统随机分配端口号。
@@ -1080,7 +1080,7 @@ tcp.bind(bindAddr, (err: BusinessError) => {
 
 bind(address: NetAddress): Promise\<void\>
 
-绑定IP地址和端口，端口可以指定为0由系统随机分配或指定为其它非0端口。使用Promise方法作为异步方法。
+绑定IP地址和端口，端口可以指定为0由系统随机分配或指定为其他非0端口。使用Promise方法作为异步方法。
 
 > **说明：**
 > bind方法如果因为端口冲突而执行失败，则会由系统随机分配端口号。

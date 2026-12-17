@@ -1045,7 +1045,7 @@ HTTP 请求方法。
 | MULT_CHOICE       | 300  | 多种选择。                                                   |
 | MOVED_PERM        | 301  | 永久移动。请求的资源已被永久的移动到新URI，返回信息会包括新的URI，浏览器会自动定向到新URI。 |
 | MOVED_TEMP        | 302  | 临时移动。                                                   |
-| SEE_OTHER         | 303  | 查看其它地址。                                               |
+| SEE_OTHER         | 303  | 查看其他地址。                                               |
 | NOT_MODIFIED      | 304  | 未修改。                                                     |
 | USE_PROXY         | 305  | 使用代理。                                                   |
 | BAD_REQUEST       | 400  | 客户端请求的语法错误，服务器无法理解。                       |

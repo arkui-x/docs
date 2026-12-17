@@ -21,13 +21,13 @@
 
 ### 第一部分：**产品定制层**（products）
 
-&emsp;&emsp;由于不同操作系统之间的**数据平台差异**等客观原因，部分功能基于各平台的独特能力来实现不可避免。基于此，在products层，建议开发者建立两个module，分别命名为harmonyos和arkuix。在不同的hap包中集成对应的独特功能模块，最终编译成独立的hap包，以此实现功能隔离的效果。<br>
+&emsp;&emsp;由于不同操作系统之间的**数据平台差异**等客观原因，部分功能基于各平台的独特能力来实现不可避免。基于此，在products层，建议开发者建立两个module，分别命名为HarmonyOS和arkuix。在不同的hap包中集成对应的独特功能模块，最终编译成独立的hap包，以此实现功能隔离的效果。<br>
 
 &emsp;&emsp;当然，倘若在App的实际开发进程中确定所有功能在三端应用时均可实现，也就是不需要考虑平台差异性问题，可以直接采用单hap设计。开发者需要根据实际开发状况进行全面综合的考量。
 
 | 运行设备平台（系统能力支持） | module    | 编译产物：hap包 |
 | ---------------------------- | --------- | --------------- |
-| HarmonyOS Next               | harmonyos | harmonyos.hap   |
+| HarmonyOS Next               | HarmonyOS | harmonyos.hap   |
 | Android                      | arkuix    | arkuix.hap      |
 | iOS                          | arkuix    | arkuix.hap      |
 

@@ -121,9 +121,9 @@ foundation/arkui/ace_engine
 
 ## 编译构建流程
 
-为了支持一套代码在OpenHarmony和其它平台同时构建，需要根据代码结构动态对编译配置进行调整，因为对外依赖可能不同，并且不同环境下可能依赖的外部源码都有差异，所以必须对编译目标(targets)都进行动态的定义，否则无法保持一致。
+为了支持一套代码在OpenHarmony和其他平台同时构建，需要根据代码结构动态对编译配置进行调整，因为对外依赖可能不同，并且不同环境下可能依赖的外部源码都有差异，所以必须对编译目标(targets)都进行动态的定义，否则无法保持一致。
 
--  **编译入口：** OpenHarmony的编译入口为bundle.json，这里定义了子系统的部件以及对外的接口，放在对应子系统根目录下，ArkUI的其它平台构建暂不需要，使用固定模块名“ace_packages”作为入口。
+-  **编译入口：** OpenHarmony的编译入口为bundle.json，这里定义了子系统的部件以及对外的接口，放在对应子系统根目录下，ArkUI的其他平台构建暂不需要，使用固定模块名“ace_packages”作为入口。
 
 -  **全局配置：** 根目录下的BUILD.gn以及ace_config.gni为全局的配置，其中BUILD.gn下定义了全局使用的“ace_config”、“ace_test_config”，其中ace_config.gni分别定义了以下配置：
     * 全局的变量配置，如“enable_ace_debug”，通过开关进行编译控制。
@@ -203,7 +203,7 @@ foundation/arkui/ace_engine
     ]
     ```
   
-    这个文件定义了该平台的所有差异化配置，如宏、cflags、平台特有的依赖，以及一些功能性的开关。在具体的模块定义中，宏、cflags这一类编译配置直接从config引入，其它差异需要定义为功能性的开关，如上述的“use_curl_download”，使模块gn及特性的定义更清晰。
+    这个文件定义了该平台的所有差异化配置，如宏、cflags、平台特有的依赖，以及一些功能性的开关。在具体的模块定义中，宏、cflags这一类编译配置直接从config引入，其他差异需要定义为功能性的开关，如上述的“use_curl_download”，使模块gn及特性的定义更清晰。
   
 -  **动态目标定义：** 基于上述平台的配置，就可以实现动态的定义目标，以base模块为例：
 
@@ -308,9 +308,9 @@ foundation/arkui/ace_engine
 ## 开发原则
 
 - 所有功能实现遵循分层设计
-- frameworks目录下的所有模块都是平台无关的，不能依赖adapter目录下的模块，不能依赖除JS引擎相关的其它子系统
+- frameworks目录下的所有模块都是平台无关的，不能依赖adapter目录下的模块，不能依赖除JS引擎相关的其他子系统
 - 平台相关的代码都必须放到adapter目录对应的平台下，如果需要在frameworks中引用相关，需要进行适当的接口抽象
-- 非OpenHarmony的adapter中不能依赖OpenHarmony其它子系统的模块（例外：该子系统有跨平台计划并且通用）
+- 非OpenHarmony的adapter中不能依赖OpenHarmony其他子系统的模块（例外：该子系统有跨平台计划并且通用）
 - frameworks/core不允许依赖frameworks/bridge下的模块
 - 新增代码不可直接依赖skia接口，使用graphic_2d提供的drawing接口
 - 修改OpenHarmony仓中的内容要保证各平台都能编译通过，功能正常

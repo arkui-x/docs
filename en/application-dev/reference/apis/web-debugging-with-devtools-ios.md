@@ -48,7 +48,7 @@ If the Web debugging function is disabled, Safari cannot discover the web page t
 
 Connect your device to your computer and turn on developer mode to prepare for port forwarding.
 
-1. Please enable developer mode on the device: Open "Settings">"Safari Browser">"Advanced" in the mobile system, and turn on the "Javascript" and "Web Inspector" switches.
+1. Please enable developer mode on the device: Open "Settings">"Safari Browser">"Advanced" in the mobile system, and turn on the "JavaScript" and "Web Inspector" switches.
 
 
 ### Open the debugging tool page in Safari

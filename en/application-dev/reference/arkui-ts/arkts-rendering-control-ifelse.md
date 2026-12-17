@@ -32,7 +32,7 @@ A conditional statement updates whenever a state variable used inside the **if**
 
 3. The framework executes the build function of the branch again to add the generated child component to its parent component. If an applicable **else** branch is missing, no new build function will be executed.
 
-A condition can include Typescript expressions. As for any expression inside build functions, such an expression must not change any application state.
+A condition can include TypeScript expressions. As for any expression inside build functions, such an expression must not change any application state.
 
 
 ## Application Scenarios

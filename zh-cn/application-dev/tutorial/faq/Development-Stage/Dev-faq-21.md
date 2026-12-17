@@ -10,7 +10,7 @@ Android 平台：
 
 说明：
 
-跨平台 ArkWeb 组件是通过桥接原生侧 WebView 来实现的。框架在 WebView 初始化时，通过原生平台 WebView 提供的 addJavascriptInterface 方法，将原生桥接对象以 AceWebHandler 为名挂载到 WebView 全局对象 window 上；调用 registerJavaScriptProxy 时，再通过原生平台 WebView 提供的 evaluateJavascript 方法，将 ArkTS 侧注册对象的方法包装函数挂载到 WebView 全局对象 window 上。H5 侧调用注册的方法时，包装函数内部通过框架挂载的原生 AceWebHandler 回调 ArkTS 侧注册的方法。方法挂载时，必须保证 JavaScript 上下文初始化完成，否则会导致方法挂载失败。
+跨平台 ArkWeb 组件是通过桥接原生侧 WebView 来实现的。框架在 WebView 初始化时，通过原生平台 WebView 提供的 addJavascriptInterface 方法，将原生桥接对象以 AceWebHandler 为名挂载到 WebView 全局对象 window 上；调用 registerJavaScriptProxy 时，再通过原生平台 WebView 提供的 evaluateJavaScript 方法，将 ArkTS 侧注册对象的方法包装函数挂载到 WebView 全局对象 window 上。H5 侧调用注册的方法时，包装函数内部通过框架挂载的原生 AceWebHandler 回调 ArkTS 侧注册的方法。方法挂载时，必须保证 JavaScript 上下文初始化完成，否则会导致方法挂载失败。
 
 关键代码片段：
 
@@ -18,7 +18,7 @@ Android 平台：
 
 ![image](../figures/Dev-faq-21-1.png)
 
-调用 registerJavaScriptProxy 时，通过 evaluateJavascript 将方法包装函数挂载到 window 上，包装函数内部通过原生侧 AceWebHandler 回调 ArkTS 侧注册的方法：
+调用 registerJavaScriptProxy 时，通过 evaluateJavaScript 将方法包装函数挂载到 window 上，包装函数内部通过原生侧 AceWebHandler 回调 ArkTS 侧注册的方法：
 
 ![image](../figures/Dev-faq-21-2.png)
 

@@ -2262,7 +2262,7 @@ client端向低功耗蓝牙设备写入特定的特征值。使用Callback异步
 
 | 参数名         | 类型                                    | 必填 | 说明                                                   |
 | -------------- | --------------------------------------- | ---- | ------------------------------------------------------ |
-| characteristic | [BLECharacteristic](#blecharacteristic) | 是   | 蓝牙设备特征对应的二进制值及其它参数。                 |
+| characteristic | [BLECharacteristic](#blecharacteristic) | 是   | 蓝牙设备特征对应的二进制值及其他参数。                 |
 | writeType      | GattWriteType                           | 是   | 蓝牙设备特征的写入类型。                               |
 | callback       | AsyncCallback&lt;void&gt;               | 是   | 回调函数。当写入成功，err为undefined，否则为错误对象。 |
 
@@ -2336,7 +2336,7 @@ client端向低功耗蓝牙设备写入特定的特征值。使用Promise异步�
 
 | 参数名         | 类型                                    | 必填 | 说明                                   |
 | -------------- | --------------------------------------- | ---- | -------------------------------------- |
-| characteristic | [BLECharacteristic](#blecharacteristic) | 是   | 蓝牙设备特征对应的二进制值及其它参数。 |
+| characteristic | [BLECharacteristic](#blecharacteristic) | 是   | 蓝牙设备特征对应的二进制值及其他参数。 |
 | writeType      | GattWriteType                           | 是   | 蓝牙设备特征的写入类型。               |
 
 **返回值：**
@@ -2414,7 +2414,7 @@ client端向低功耗蓝牙设备特定的描述符写入二进制数据。使�
 
 | 参数名     | 类型                            | 必填 | 说明                                                   |
 | ---------- | ------------------------------- | ---- | ------------------------------------------------------ |
-| descriptor | [BLEDescriptor](#bledescriptor) | 是   | 蓝牙设备描述符的二进制值及其它参数。                   |
+| descriptor | [BLEDescriptor](#bledescriptor) | 是   | 蓝牙设备描述符的二进制值及其他参数。                   |
 | callback   | AsyncCallback&lt;void&gt;       | 是   | 回调函数。当写入成功，err为undefined，否则为错误对象。 |
 
 **错误码**：
@@ -2473,7 +2473,7 @@ client端向低功耗蓝牙设备特定的描述符写入二进制数据。使�
 
 | 参数名     | 类型                            | 必填 | 说明                                 |
 | ---------- | ------------------------------- | ---- | ------------------------------------ |
-| descriptor | [BLEDescriptor](#bledescriptor) | 是   | 蓝牙设备描述符的二进制值及其它参数。 |
+| descriptor | [BLEDescriptor](#bledescriptor) | 是   | 蓝牙设备描述符的二进制值及其他参数。 |
 
 **返回值：**
 
