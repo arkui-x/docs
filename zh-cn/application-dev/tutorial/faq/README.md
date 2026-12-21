@@ -61,6 +61,7 @@
 - [ArkUI-X Android应用设置非沉浸式失效问题](Development-Stage/Dev-faq-28.md)
 - [ArkUI-X iOS 编译提示 double-quoted include 警告](Development-Stage/Dev-faq-29.md)
 - [ArkUI-X开启二进制裁剪（ace_engine_enable_reduce_eh_frame）后如何获取和解析native崩溃堆栈](Development-Stage/Dev-faq-30.md)
+- [ArkUI-X工程编译报错"The ArkUI-X project's structure has been changed"](Development-Stage/Dev-faq-31.md)
 
 ### 问题自排查
 
