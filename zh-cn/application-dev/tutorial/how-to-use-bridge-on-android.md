@@ -617,7 +617,7 @@ bridgeImpl.registerMethod({name: "getArkTSData", method: this.getArkTSData});
 
 try {
 	// ArkUI侧函数名加ArkUI侧方法形参对应的实参调用
-	Object result = bridgeImpl.callMethodSync("getArkTsData", 100);
+	Object result = bridgeImpl.callMethodSync("getArkTSData", 100);
 } catch (Exception e) {
     textView1.setText(e.toString());
 }
@@ -857,7 +857,7 @@ public class BridgeMessageListener implements IMessageListener {
 
     @Override
     public void onMessageResponse(Object o) {
-        System.out.println("ArkTs received data is " + o.toString());
+        System.out.println("ArkTS received data is " + o.toString());
     }
 }
 
@@ -874,21 +874,21 @@ public class BridgeMethodResult implements IMethodResult {
     @Override
     public void onSuccess(Object object) {
         if (object == null) {
-            System.out.println("ArkTs method call success, return data is null.");
+            System.out.println("ArkTS method call success, return data is null.");
         } else {
-            System.out.println("ArkTs method call success, return data is " + object.toString());
+            System.out.println("ArkTS method call success, return data is " + object.toString());
         }
     }
 
     @Override
     public void onError(String methodName, int errorCode, String errorMessage) {
-        System.out.println("ArkTs method call error, methodName : " + methodName +
+        System.out.println("ArkTS method call error, methodName : " + methodName +
                                                     "errorCode: " + errorCode +
                                                     "errorMessage: " + errorMessage);
     }
     @Override
     public void onMethodCancel(String methodName) {
-        System.out.println("ArkTs cancel method is " + methodName);
+        System.out.println("ArkTS cancel method is " + methodName);
     }
 }
 

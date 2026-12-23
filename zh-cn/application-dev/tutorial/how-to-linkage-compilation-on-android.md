@@ -30,13 +30,13 @@ task ArkTSBuildTask {
       if (os.contains("win")) {
         exec {
           //Windows系统执行此命令触发联动编译
-          commandLine 'cmd', '/c', '.\\\\buildArkTs'
+          commandLine 'cmd', '/c', '.\\\\buildArkTS'
           workingDir file( project.projectDir.getAbsolutePath() + '\\\\..' )
         }
       } else {
         exec {
           //Linux和Mac系统执行此命令触发联动编译
-          commandLine 'sh', '-c', 'chmod +x ./buildArkTs && ./buildArkTs'
+          commandLine 'sh', '-c', 'chmod +x ./buildArkTS && ./buildArkTS'
           workingDir file( project.projectDir.getAbsolutePath() + '/..' )
         }
       }
@@ -47,7 +47,7 @@ task ArkTSBuildTask {
 
 - #### 配置编译module
 
-可手动在Android工程下的buildArkts脚本中添加跨平台module，默认编译entry，用于编译指定module文件。
+可手动在Android工程下的buildArkTS脚本中添加跨平台module，默认编译entry，用于编译指定module文件。
 
 例：moduleLists=entry,testmodule
 
@@ -57,13 +57,13 @@ moduleLists=entry
 
 - #### 配置Android的arkuix输出路径
 
-可手动在Android工程下的buildArkts脚本中修改Android应用中module的输出路径。
+可手动在Android工程下的buildArkTS脚本中修改Android应用中module的输出路径。
 ```
 android_arkuix_path="$project_path/.arkui-x/android/app/src/main/assets/arkui-x"
 ```
 - #### 配置Android的systemRes输出路径
 
-可手动在Android工程下的buildArkts脚本中修改Android应用中systemRes的输出路径。
+可手动在Android工程下的buildArkTS脚本中修改Android应用中systemRes的输出路径。
 ```
 android_systemRes_path="$project_path/.arkui-x/android/app/src/main/assets/arkui-x/systemres"
 ```

@@ -28,13 +28,13 @@ task ArkTSBuildTask {
       if (os.contains("win")) {
         exec {
           // Run this command on Windows to trigger linkage build.
-          commandLine 'cmd', '/c', '.\\\\buildArkTs'
+          commandLine 'cmd', '/c', '.\\\\buildArkTS'
           workingDir file( project.projectDir.getAbsolutePath() + '\\\\..' )
         }
       } else {
         exec {
           // Run this command on Linux or macOS to trigger linkage build.
-          commandLine 'sh', '-c', 'chmod +x ./buildArkTs && ./buildArkTs'
+          commandLine 'sh', '-c', 'chmod +x ./buildArkTS && ./buildArkTS'
           workingDir file( project.projectDir.getAbsolutePath() + '/..' )
         }
       }
@@ -45,7 +45,7 @@ task ArkTSBuildTask {
 
 #### Configuring the Module to Be Built
 
-Add a cross-platform module (module to build) to the **buildArkts** script in the Android project. By default, **entry** is built.
+Add a cross-platform module (module to build) to the **buildArkTS** script in the Android project. By default, **entry** is built.
 
 Example: moduleLists=entry,testmodule
 
@@ -55,13 +55,13 @@ moduleLists=entry
 
 #### Configuring the Output Path of arkuix
 
-Change the output path of the module in the **buildArkts** script of the Android project.
+Change the output path of the module in the **buildArkTS** script of the Android project.
 ```
 android_arkuix_path="$project_path/.arkui-x/android/app/src/main/assets/arkui-x"
 ```
 #### Configuring the Output Path of systemRes
 
-Change the output path of **systemRes** in the **buildArkts** script of the Android project.
+Change the output path of **systemRes** in the **buildArkTS** script of the Android project.
 ```
 android_systemRes_path="$project_path/.arkui-x/android/app/src/main/assets/arkui-x/systemres"
 ```
