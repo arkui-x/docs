@@ -5,7 +5,7 @@
 
 ### 创建工程
 
-在Deveco Studio中导入ArkUI-X Sample，快速创建跨平台工程。
+在DevEco Studio中导入ArkUI-X Sample，快速创建跨平台工程。
 
 1. 点击File > New > Import > Import Sample。
    ![import_sample](figures/import_sample.png)
@@ -43,7 +43,7 @@ DevEco Studio可打包生成不同平台的应用包，在Windows平台上同时
 
 ### 创建Library
 
-在Deveco Studio中导入ArkUI-X Sample，快速创建跨平台工程。
+在DevEco Studio中导入ArkUI-X Sample，快速创建跨平台工程。
 
 1. 点击File > New > Import > Import Sample。
    ![import_sample](figures/import_sample.png)

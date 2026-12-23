@@ -24,12 +24,12 @@ configBuildFlag=false
 if [ "$configBuildFlag" = "false" ]; then
     exit 0
 fi
-sh ${SRCROOT}/buildArkTs.sh
+sh ${SRCROOT}/buildArkTS.sh
 ```
 
 #### Configuring the Module to Be Built
 
-Add a cross-platform module (module to build) to the **buildArkts** script in the iOS project. By default, **entry** is built.
+Add a cross-platform module (module to build) to the **buildArkTS** script in the iOS project. By default, **entry** is built.
 
 Example: moduleLists=entry,testmodule
 
@@ -39,14 +39,14 @@ moduleLists=entry
 
 #### Configuring the Output Path of arkuix
 
-Change the output path of the module in the **buildArkts** script of the iOS project.
+Change the output path of the module in the **buildArkTS** script of the iOS project.
 ```
 ios_arkuix_path="$project_path/.arkui-x/ios/arkui-x"
 ```
 
 #### Configuring the Output Path of systemRes
 
-Change the output path of **systemRes** in the **buildArkts** script of the iOS project.
+Change the output path of **systemRes** in the **buildArkTS** script of the iOS project.
 ```
 ios_systemRes_path="$project_path/.arkui-x/ios/arkui-x/systemres"
 ```

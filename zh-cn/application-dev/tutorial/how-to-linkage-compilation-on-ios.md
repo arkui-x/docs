@@ -24,13 +24,13 @@ configBuildFlag=false
 if [ "$configBuildFlag" = "false" ]; then
     exit 0
 fi
-sh ${SRCROOT}/buildArkTs.sh
+sh ${SRCROOT}/buildArkTS.sh
 ```
 
 - #### 配置编译module
 
 
-可手动在iOS工程下的buildArkts脚本中添加跨平台module，默认编译entry，用于编译指定module文件。
+可手动在iOS工程下的buildArkTS脚本中添加跨平台module，默认编译entry，用于编译指定module文件。
 例：moduleLists=entry,testmodule
 ```
 moduleLists=entry
@@ -38,14 +38,14 @@ moduleLists=entry
 
 - #### 配置iOS的arkuix输出路径
 
-可手动在iOS工程下的buildArkts脚本中修改iOS应用中module的输出路径。
+可手动在iOS工程下的buildArkTS脚本中修改iOS应用中module的输出路径。
 ```
 ios_arkuix_path="$project_path/.arkui-x/ios/arkui-x"
 ```
 
 - #### 配置iOS的systemRes输出路径
 
-可手动在iOS工程下的buildArkts脚本中修改iOS应用中systemRes的输出路径。
+可手动在iOS工程下的buildArkTS脚本中修改iOS应用中systemRes的输出路径。
 ```
 ios_systemRes_path="$project_path/.arkui-x/ios/arkui-x/systemres"
 ```

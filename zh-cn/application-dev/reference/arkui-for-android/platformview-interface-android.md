@@ -150,14 +150,14 @@ IPlatformView getPlatformView(String platformViewId)
 IPlatformView getPlatformView(String platformViewId, String data)<sup>22+</sup>
 > **说明：**
 >
-> 可选重载，用于需要从ArkTs侧传递数据到原生侧的场景。
+> 可选重载，用于需要从ArkTS侧传递数据到原生侧的场景。
 
 **参数：** 
 
 | 参数名          | 类型             | 必填 | 说明           |
 | --------------- | ---------------- | ---- | -------------- |
 | platformViewId | String | 是   | 原生组件的ID。 |
-| data | String | 是   | ArkTs侧传递的数据。 |
+| data | String | 是   | ArkTS侧传递的数据。 |
 
 **返回值：** 
 
