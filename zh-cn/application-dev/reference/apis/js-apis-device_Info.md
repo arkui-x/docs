@@ -138,8 +138,6 @@ import deviceInfo from '@ohos.deviceInfo'
 
 设备类型枚举值。
 
-**原子化服务API**：从API version 20开始，该接口支持在原子化服务中使用。
-
 **系统能力**：SystemCapability.Startup.SystemInfo
 
 | 名称 | 值   | 说明                       |

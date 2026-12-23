@@ -4,11 +4,6 @@
 \@Prop装饰的变量可以和父组件建立单向的同步关系。\@Prop装饰的变量是可变的，但是变化不会同步回其父组件。
 
 
-> **说明：**
->
-> 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
-
-
 ## 概述
 
 \@Prop装饰的变量和父组件建立单向的同步关系：
@@ -214,8 +209,6 @@ struct ParentComponent {
 
 ParentComponent的状态变量countDownStartValue的变化将重置CountDownComponent的count。
 
-
-
 ```ts
 @Component
 struct CountDownComponent {
@@ -280,8 +273,6 @@ struct ParentComponent {
 
 父组件中\@State如果装饰的数组，其数组项也可以初始化\@Prop。以下示例中父组件Index中\@State装饰的数组arr，将其数组项初始化子组件Child中\@Prop装饰的value。
 
-
-
 ```ts
 @Component
 struct Child {
@@ -332,8 +323,6 @@ struct Index {
 
 假设我们点击了多次，所有变量的本地取值都是“7”。
 
-
-
 ```
 7
 7
@@ -346,8 +335,6 @@ struct Index {
 
 
 单击replace entire arr后，屏幕将显示以下信息。
-
-
 
 ```
 3

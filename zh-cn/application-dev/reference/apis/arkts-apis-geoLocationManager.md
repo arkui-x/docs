@@ -91,8 +91,6 @@ import { geoLocationManager } from '@kit.LocationKit';
 
 **支持平台：** Android 、iOS
 
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.Location.Location.Core
 
 | 名称 | 类型 | 只读 | 可选 | 说明 | Android平台 | iOS平台 |
@@ -101,7 +99,7 @@ import { geoLocationManager } from '@kit.LocationKit';
 | scenario | [LocationRequestScenario](#locationrequestscenario) | 否 | 是 | 表示场景信息。当scenario取值为UNSET时，priority参数生效，否则priority参数不生效；当scenario和priority均取值为UNSET时，无法发起定位请求。取值范围见[LocationRequestScenario](#locationrequestscenario)的定义。默认值为UNSET。 | 支持 | 支持 |
 | timeInterval | number | 否 | 是 |  表示上报位置信息的时间间隔，单位为秒。<br/>取值范围为大于等于0的值。<br/>默认值为对应定位模式下允许的最小时间间隔：<br/>默认值在GNSS定位时为1秒，网络定位时为20秒。<br/>当设置值小于最小间隔时，以最小时间间隔生效。<br/>设置为0时不对时间间隔进行校验，直接上报位置信息。 | 支持 | 支持 |
 | distanceInterval | number | 否 | 是 | 表示上报位置信息的距离间隔。单位是米，默认值为0，取值范围为大于等于0。等于0时对位置上报距离间隔无限制。 | 支持 | 支持 |
-| maxAccuracy | number | 否 | 是 |  应用向系统请求位置信息时要求的精度值，单位为米。该参数仅在精确位置功能场景（即同时授权了ohos.permission.APPROXIMATELY_LOCATION和ohos.permission.LOCATION 权限）下有效，模糊位置功能生效场景（即仅授权了ohos.permission.APPROXIMATELY_LOCATION 权限）下该字段无意义。<br/>该参数生效的情况下，系统会对比GNSS或网络定位服务上报的位置信息与应用的位置信息申请。当位置信息[Location](#location)中的精度值（accuracy）小于等于应用要求的精度值（maxAccuracy）时，位置信息会返回给应用；否则系统将丢弃本次收到的位置信息。<br/>默认值为0，表示不限制位置信息的精度，取值范围为大于等于0。<br/>当scenario为NAVIGATION/TRAJECTORY_TRACKING/CAR_HAILING或者priority为ACCURACY时建议设置maxAccuracy为大于10的值。<br/>当scenario为DAILY_LIFE_SERVICE/NO_POWER或者priority为LOW_POWER/FIRST_FIX时建议设置maxAccuracy为大于100的值。<br/> | 支持 | 支持 |
+| maxAccuracy | number | 否 | 是 |  应用向系统请求位置信息时要求的精度值，单位为米。该参数仅在精确位置功能场景（即同时授权了ohos.permission.APPROXIMATELY_LOCATION和ohos.permission.LOCATION 权限）下有效，模糊位置功能生效场景（即仅授权了ohos.permission.APPROXIMATELY_LOCATION 权限）下该字段无意义。<br/>该参数生效的情况下，系统会对比GNSS或网络定位服务上报的位置信息与应用的位置信息申请。当位置信息[Location](#location)中的精度值（accuracy）小于等于应用要求的精度值（maxAccuracy）时，位置信息会返回给应用；否则系统将丢弃本次收到的位置信息。<br/>默认值为0，表示不限制位置信息的精度，取值范围为大于等于0。<br/>当scenario为NAVIGATION/TRAJECTORY_TRACKING/CAR_HAILING或者priority为ACCURACY时建议设置maxAccuracy为大于10的值。<br/>当scenario为DAILY_LIFE_SERVICE/NO_POWER或者priority为LOW_POWER/FIRST_FIX时建议设置maxAccuracy为大于100的值。| 支持 | 支持 |
 
 
 ## CurrentLocationRequest
@@ -109,8 +107,6 @@ import { geoLocationManager } from '@kit.LocationKit';
 当前位置信息请求参数。
 
 **支持平台：** Android 、iOS
-
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
 
 **系统能力：** SystemCapability.Location.Location.Core
 
@@ -127,15 +123,13 @@ import { geoLocationManager } from '@kit.LocationKit';
 
 **支持平台：** Android 、iOS
 
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.Location.Location.Core
 
 | 名称 | 类型 | 只读 | 可选 | 说明 | Android平台 | iOS平台 |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
 | interval | number | 否 | 否 | 表示上报位置信息的时间间隔，单位是秒。默认值为1，取值范围为大于等于0。等于0时对位置上报时间间隔无限制。| 支持 | 支持 |
 | locationScenario | [UserActivityScenario](#useractivityscenario22) &#124; [PowerConsumptionScenario](#powerconsumptionscenario22) | 否 | 否 | 表示定位的场景信息。取值范围见[UserActivityScenario](#useractivityscenario22)和[PowerConsumptionScenario](#powerconsumptionscenario22)的定义。 | 支持 | 支持 |
-| needPoi<sup>22+ | boolean | 否 | 是 | 表示是否需要获取当前位置附近的POI信息。false代表不需要获取当前位置附近的POI信息，true代表需要获取当前位置附近的POI信息。不设置时，默认值为false。<br/>该参数仅在精确位置功能场景（即同时授权了ohos.permission.APPROXIMATELY_LOCATION和ohos.permission.LOCATION 权限）下有效，模糊位置功能生效场景（即仅授权了ohos.permission.APPROXIMATELY_LOCATION 权限）下不返回POI信息。<br/>**原子化服务API：** 从API version 19开始，该接口支持在原子化服务中使用。| 支持 | 支持 |
+| needPoi<sup>22+ | boolean | 否 | 是 | 表示是否需要获取当前位置附近的POI信息。false代表不需要获取当前位置附近的POI信息，true代表需要获取当前位置附近的POI信息。不设置时，默认值为false。<br/>该参数仅在精确位置功能场景（即同时授权了ohos.permission.APPROXIMATELY_LOCATION和ohos.permission.LOCATION 权限）下有效，模糊位置功能生效场景（即仅授权了ohos.permission.APPROXIMATELY_LOCATION 权限）下不返回POI信息。| 支持 | 支持 |
 
 ## SingleLocationRequest<sup>22+</sup>
 
@@ -143,15 +137,13 @@ import { geoLocationManager } from '@kit.LocationKit';
 
 **支持平台：** Android 、iOS
 
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.Location.Location.Core
 
 | 名称 | 类型 | 只读 | 可选 | 说明 | Android平台 | iOS平台 |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
 | locatingPriority | [LocatingPriority](#locatingpriority22) | 否 | 否 | 表示优先级信息。取值范围见[LocatingPriority](#locatingpriority22)的定义。| 支持 | 支持 |
 | locatingTimeoutMs | number | 否 | 否 | 表示超时时间，单位是毫秒，最小为1000毫秒。取值范围为大于等于1000。 | 支持 | 支持 |
-| needPoi<sup>22+ | boolean | 否 | 是 | 表示是否需要获取当前位置附近的POI信息。false代表不需要获取当前位置附近的POI信息，true代表需要获取当前位置附近的POI信息。不设置时，默认值为false。<br/>该参数仅在精确位置功能场景（即同时授权了ohos.permission.APPROXIMATELY_LOCATION和ohos.permission.LOCATION 权限）下有效，模糊位置功能生效场景（即仅授权了ohos.permission.APPROXIMATELY_LOCATION 权限）下不返回POI信息。<br/>**原子化服务API：** 从API version 19开始，该接口支持在原子化服务中使用。| 支持 | 支持 |
+| needPoi<sup>22+ | boolean | 否 | 是 | 表示是否需要获取当前位置附近的POI信息。false代表不需要获取当前位置附近的POI信息，true代表需要获取当前位置附近的POI信息。不设置时，默认值为false。<br/>该参数仅在精确位置功能场景（即同时授权了ohos.permission.APPROXIMATELY_LOCATION和ohos.permission.LOCATION 权限）下有效，模糊位置功能生效场景（即仅授权了ohos.permission.APPROXIMATELY_LOCATION 权限）下不返回POI信息。| 支持 | 支持 |
 
 
 ## SatelliteStatusInfo
@@ -225,8 +217,6 @@ GNSS围栏的配置参数。目前只支持圆形围栏。
 
 **支持平台：** Android 、iOS
 
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.Location.Location.Core
 
 | 名称 | 值 | 说明 | Android平台 | iOS平台 |
@@ -246,23 +236,23 @@ GNSS围栏的配置参数。目前只支持圆形围栏。
 
 | 名称 | 类型 | 只读 | 可选 | 说明 | Android平台 | iOS平台 |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
-| latitude | number| 否 | 否 | 表示纬度信息，正值表示北纬，负值表示南纬。取值范围为-90到90。仅支持WGS84坐标系。<br/>**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| longitude | number| 否 | 否 | 表示经度信息，正值表示东经，负值表是西经。取值范围为-180到180。仅支持WGS84坐标系。<br/>**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| altitude | number | 否 | 否 | 表示高度信息，单位米。<br/>**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| accuracy | number | 否 | 否 | 表示精度信息，单位米。<br/>**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| speed | number | 否 | 否 |表示速度信息，单位米每秒。<br/>**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| timeStamp | number | 否 | 否 | 表示位置时间戳，UTC格式。<br/>**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| direction | number | 否 | 否 | 表示航向信息。单位是“度”，取值范围为0到360。<br/>**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| timeSinceBoot | number | 否 | 否 | 表示获取位置成功的时间戳，值表示从本次开机到获取位置成功所经过的时间，单位为纳秒。<br/>**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| additions | Array&lt;string&gt;| 否 | 是 | 附加信息。<br/>**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| additionSize | number| 否 | 是 | 附加信息数量。取值范围为大于等于0。<br/>**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| additionsMap<sup>22+</sup> | Map&lt;string, string&gt;| 否 | 是 | 附加信息。具体内容和顺序与additions一致。<br/>**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| altitudeAccuracy<sup>22+</sup> |number | 否 | 是 | 表示高度信息的精度，单位米。<br/>**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| speedAccuracy<sup>22+</sup> | number| 否 | 是 | 表示速度信息的精度，单位米每秒。<br/>**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| directionAccuracy<sup>22+</sup> | number| 否 | 是 | 表示航向信息的精度。单位是“度”，取值范围为0到360。<br/>**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| uncertaintyOfTimeSinceBoot<sup>22+</sup> | number| 否 | 是 | 表示位置时间戳的不确定度。<br/>**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| sourceType<sup>22+</sup> | [LocationSourceType](#locationsourcetype22) | 否 | 是 | 表示定位结果的来源。<br/>**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
-| poi<sup>22+</PoiInfo> | [PoiInfo](#poiinfo22) | 否 | 是 | 表示当前位置附近的POI信息。<br/>**原子化服务API：** 从API version 19开始，该接口支持在原子化服务中使用。 | 支持 | 支持 |
+| latitude | number| 否 | 否 | 表示纬度信息，正值表示北纬，负值表示南纬。取值范围为-90到90。仅支持WGS84坐标系。 | 支持 | 支持 |
+| longitude | number| 否 | 否 | 表示经度信息，正值表示东经，负值表是西经。取值范围为-180到180。仅支持WGS84坐标系。 | 支持 | 支持 |
+| altitude | number | 否 | 否 | 表示高度信息，单位米。 | 支持 | 支持 |
+| accuracy | number | 否 | 否 | 表示精度信息，单位米。 | 支持 | 支持 |
+| speed | number | 否 | 否 |表示速度信息，单位米每秒。 | 支持 | 支持 |
+| timeStamp | number | 否 | 否 | 表示位置时间戳，UTC格式。 | 支持 | 支持 |
+| direction | number | 否 | 否 | 表示航向信息。单位是“度”，取值范围为0到360。 | 支持 | 支持 |
+| timeSinceBoot | number | 否 | 否 | 表示获取位置成功的时间戳，值表示从本次开机到获取位置成功所经过的时间，单位为纳秒。 | 支持 | 支持 |
+| additions | Array&lt;string&gt;| 否 | 是 | 附加信息。 | 支持 | 支持 |
+| additionSize | number| 否 | 是 | 附加信息数量。取值范围为大于等于0。 | 支持 | 支持 |
+| additionsMap<sup>22+</sup> | Map&lt;string, string&gt;| 否 | 是 | 附加信息。具体内容和顺序与additions一致。 | 支持 | 支持 |
+| altitudeAccuracy<sup>22+</sup> |number | 否 | 是 | 表示高度信息的精度，单位米。 | 支持 | 支持 |
+| speedAccuracy<sup>22+</sup> | number| 否 | 是 | 表示速度信息的精度，单位米每秒。 | 支持 | 支持 |
+| directionAccuracy<sup>22+</sup> | number| 否 | 是 | 表示航向信息的精度。单位是“度”，取值范围为0到360。 | 支持 | 支持 |
+| uncertaintyOfTimeSinceBoot<sup>22+</sup> | number| 否 | 是 | 表示位置时间戳的不确定度。 | 支持 | 支持 |
+| sourceType<sup>22+</sup> | [LocationSourceType](#locationsourcetype22) | 否 | 是 | 表示定位结果的来源。 | 支持 | 支持 |
+| poi<sup>22+</sup> | [PoiInfo](#poiinfo22) | 否 | 是 | 表示当前位置附近的POI信息。 | 支持 | 支持 |
 
 
 ## GeofenceTransition<sup>22+</sup>
@@ -316,8 +306,6 @@ GNSS地理围栏请求参数。
 
 **支持平台：** Android 、iOS
 
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.Location.Location.Core
 
 | 名称 | 值 | 说明 | Android平台 | iOS平台 |
@@ -333,8 +321,6 @@ GNSS地理围栏请求参数。
 位置请求中定位场景类型。
 
 **支持平台：** Android 、iOS
-
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
 
 **系统能力：** SystemCapability.Location.Location.Core
 
@@ -439,8 +425,6 @@ GNSS地理围栏请求参数。
 
 **支持平台：** Android 、iOS
 
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.Location.Location.Core
 
 | 名称 | 值 | 说明 | Android平台 | iOS平台 |
@@ -456,8 +440,6 @@ GNSS地理围栏请求参数。
 
 **支持平台：** Android 、iOS
 
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.Location.Location.Core
 
 | 名称 | 值 | 说明 | Android平台 | iOS平台 |
@@ -471,8 +453,6 @@ GNSS地理围栏请求参数。
 持续定位过程中的错误信息。
 
 **支持平台：** Android 、iOS
-
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
 
 **系统能力：** SystemCapability.Location.Location.Core
 
@@ -491,8 +471,6 @@ GNSS地理围栏请求参数。
 
 **支持平台：** Android 、iOS
 
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.Location.Location.Core
 
 | 名称 | 值 | 说明 | Android平台 | iOS平台 |
@@ -507,8 +485,6 @@ GNSS地理围栏请求参数。
 位置请求中的用户活动场景类型。
 
 **支持平台：** Android 、iOS
-
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
 
 **系统能力：** SystemCapability.Location.Location.Core
 
@@ -530,8 +506,6 @@ on(type: 'locationChange', request: LocationRequest | ContinuousLocationRequest,
 开启位置变化订阅，并发起定位请求。使用callback异步回调。
 
 **支持平台：** Android 、iOS
-
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
 
 **需要权限：** ohos.permission.APPROXIMATELY_LOCATION
 
@@ -594,8 +568,6 @@ off(type: 'locationChange', callback?: Callback&lt;Location&gt;): void
 
 **支持平台：** Android 、iOS
 
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
-
 **需要权限：** ohos.permission.APPROXIMATELY_LOCATION
 
 **系统能力：** SystemCapability.Location.Location.Core
@@ -645,8 +617,6 @@ on(type: 'locationError', callback: Callback&lt;LocationError&gt;): void
 在Android API Level 29及以上，此回调不会被调用。
 
 **支持平台：** Android 、iOS
-
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
 
 **需要权限：** ohos.permission.APPROXIMATELY_LOCATION
 
@@ -704,8 +674,6 @@ off(type: 'locationError', callback?: Callback&lt;LocationError&gt;): void
 取消订阅持续定位过程中的错误码。
 
 **支持平台：** Android 、iOS
-
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
 
 **需要权限：** ohos.permission.APPROXIMATELY_LOCATION
 
@@ -1256,8 +1224,6 @@ getCurrentLocation(request: CurrentLocationRequest | SingleLocationRequest, call
 
 **支持平台：** Android 、iOS
 
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
-
 **需要权限：** ohos.permission.APPROXIMATELY_LOCATION
 
 **系统能力：** SystemCapability.Location.Location.Core
@@ -1330,8 +1296,6 @@ getCurrentLocation(callback: AsyncCallback&lt;Location&gt;): void
 
 **支持平台：** Android 、iOS
 
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
-
 **需要权限：** ohos.permission.APPROXIMATELY_LOCATION
 
 **系统能力：** SystemCapability.Location.Location.Core
@@ -1383,8 +1347,6 @@ getCurrentLocation(request?: CurrentLocationRequest | SingleLocationRequest): Pr
 获取当前位置，使用Promise异步回调。
 
 **支持平台：** Android 、iOS
-
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
 
 **需要权限：** ohos.permission.APPROXIMATELY_LOCATION
 
@@ -1457,8 +1419,6 @@ getLastLocation(): Location
 
 **支持平台：** Android 、iOS
 
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
-
 **需要权限：** ohos.permission.APPROXIMATELY_LOCATION
 
 **系统能力：** SystemCapability.Location.Location.Core
@@ -1499,8 +1459,6 @@ isLocationEnabled(): boolean
 判断位置服务是否已经开启。
 
 **支持平台：** Android 、iOS
-
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
 
 **系统能力：** SystemCapability.Location.Location.Core
 
@@ -2294,8 +2252,6 @@ getDistanceBetweenLocations(location1: Location, location2: Location): number
 
 **支持平台：** Android 、iOS
 
-**原子化服务API：** 从API version 20开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.Location.Location.Core
 
 **参数：** 
@@ -2337,8 +2293,6 @@ getDistanceBetweenLocations(location1: Location, location2: Location): number
 获取两个位置之间的直线距离。
 
 **支持平台：** Android 、iOS
-
-**原子化服务API：** 从API version 20开始，该接口支持在原子化服务中使用。
 
 **系统能力：** SystemCapability.Location.Location.Core
 

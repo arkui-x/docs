@@ -36,11 +36,9 @@ CalendarPicker(options?: CalendarOptions)
 | 参数名      | 参数类型       | 必填        | 参数描述                              |
 | ----------- | ---------- | ------| --------------------------------- |
 | hintRadius | number \| [Resource](ts-types.md#resource) | 否    | 描述日期选中态底板样式。<br/>默认值：底板样式为圆形。<br />**说明：**<br />hintRadius为0，底板样式为直角矩形。hintRadius为0 ~ 16，底板样式为圆角矩形。hintRadius>=16，底板样式为圆形 |
-| selected | Date | 否    | 设置选中项的日期。<br/>默认值：当前系统日期。<br/> |
+| selected | Date | 否    | 设置选中项的日期。<br/>默认值：当前系统日期。|
 
 ## CalendarAlign枚举说明
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 | 名称   | 描述                     |
 | ------ | ------------------------ |

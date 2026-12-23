@@ -17,8 +17,6 @@
 ## 接口
 GridRow(option?: {columns?: number | GridRowColumnOption, gutter?: Length | GutterOption, breakpoints?: BreakPoints, direction?: GridRowDirection})
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数名 |类型|必填|说明|
@@ -32,8 +30,6 @@ GridRow(option?: {columns?: number | GridRowColumnOption, gutter?: Length | Gutt
 
 栅格布局间距类型，用于描述栅格子组件不同方向的间距。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 | 参数名   | 参数类型   | 必填   | 参数描述                                     |
 | ----- | ------ | ---- | ---------------------------------------- |
 | x  | Length \| GridRowSizeOption | 否   | 栅格子组件水平方向间距。    |
@@ -42,8 +38,6 @@ GridRow(option?: {columns?: number | GridRowColumnOption, gutter?: Length | Gutt
 ## GridRowColumnOption
 
 栅格在不同宽度设备类型下，栅格列数。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 | 参数名   | 参数类型   | 必填   | 参数描述                                     |
 | ----- | ------ | ---- | ---------------------------------------- |
@@ -58,8 +52,6 @@ GridRow(option?: {columns?: number | GridRowColumnOption, gutter?: Length | Gutt
 
 栅格在不同宽度设备类型下，gutter的大小。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 | 参数名   | 参数类型   | 必填   | 参数描述                                     |
 | ----- | ------ | ---- | ---------------------------------------- |
 | xs  | Length | 否    | 在最小宽度类型设备上，栅格子组件的间距。    |
@@ -72,8 +64,6 @@ GridRow(option?: {columns?: number | GridRowColumnOption, gutter?: Length | Gutt
 ## BreakPoints
 
 设置栅格容器组件的断点。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 | 参数名   | 参数类型   | 必填   | 参数描述                                     |
 | ----- | ------ | ---- | ---------------------------------------- |
@@ -90,16 +80,12 @@ GridRow(option?: {columns?: number | GridRowColumnOption, gutter?: Length | Gutt
 
 ## BreakpointsReference枚举类型
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 | 枚举名 | 描述 |
 | -------- | -------- |
 | WindowSize | 以窗口为参照。 |
 | ComponentSize | 以容器为参照。 |
 
 ## GridRowDirection枚举类型
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 | 枚举名 | 描述 |
 | -------- | -------- |
@@ -136,7 +122,7 @@ GridRow(option?: {columns?: number | GridRowColumnOption, gutter?: Length | Gutt
 
 | 名称                       | 参数类型                            | 描述                                               |
 | ----------------------- | ----------------------------------- | ------------------------------------------- |
-| alignItems<sup>10+</sup>             | ItemAlign | 设置GridRow中的GridCol垂直主轴方向对齐方式，默认值：ItemAlign.Start<br/>**说明**：<br/>ItemAlign支持的枚举：ItemAlign.Start、ItemAlign.Center、ItemAlign.End、ItemAlign.Stretch。<br/>GridCol本身也可通过alignSelf([ItemAlign](ts-appendix-enums.md#itemalign))设置自身对齐方式。当上述两种对齐方式都设置时，以GridCol自身设置为准。<br/>从API version 10开始，该接口支持在ArkTS卡片中使用。 |
+| alignItems<sup>10+</sup>             | ItemAlign | 设置GridRow中的GridCol垂直主轴方向对齐方式，默认值：ItemAlign.Start<br/>**说明**：<br/>ItemAlign支持的枚举：ItemAlign.Start、ItemAlign.Center、ItemAlign.End、ItemAlign.Stretch。<br/>GridCol本身也可通过alignSelf([ItemAlign](ts-appendix-enums.md#itemalign))设置自身对齐方式。当上述两种对齐方式都设置时，以GridCol自身设置为准。 |
 
 
 ## 事件
@@ -146,8 +132,6 @@ GridRow(option?: {columns?: number | GridRowColumnOption, gutter?: Length | Gutt
 onBreakpointChange(callback: (breakpoints: string) => void)
 
 断点发生变化时触发回调。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 

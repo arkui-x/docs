@@ -26,8 +26,6 @@ select(option?: DocumentSelectOptions): Promise<Array\<string\>>
 
 **注意**：此接口返回的uri数组的具体使用方式参见用户文件uri介绍中的[文档类uri的使用方式](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/file-management/user-file-uri-intro.md#文档类uri的使用方式)。
 
-**原子化服务API:** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力**：SystemCapability.FileManagement.UserFileService
 
 **参数：**
@@ -72,8 +70,6 @@ select(option: DocumentSelectOptions, callback: AsyncCallback<Array\<string\>>):
 
 **注意**：此接口返回的uri数组的具体使用方式参见用户文件uri介绍中的[文档类uri的使用方式](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/file-management/user-file-uri-intro.md#文档类uri的使用方式)。
 
-**原子化服务API:** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力**：SystemCapability.FileManagement.UserFileService
 
 **参数：**
@@ -115,8 +111,6 @@ select(callback: AsyncCallback<Array\<string\>>): void
 
 **注意**：此接口返回的uri数组的具体使用方式参见用户文件uri介绍中的[文档类uri的使用方式](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/file-management/user-file-uri-intro.md#文档类uri的使用方式)。
 
-**原子化服务API:** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力**：SystemCapability.FileManagement.UserFileService
 
 **参数：**
@@ -155,8 +149,6 @@ save(option?: DocumentSaveOptions): Promise<Array\<string\>>
 通过保存模式拉起documentPicker界面，用户可以保存一个或多个文件。接口采用Promise异步返回形式，传入可选参数DocumentSaveOptions对象，返回保存文件的uri数组。
 
 **注意**：此接口返回的uri数组的具体使用方式参见用户文件uri介绍中的[文档类uri的使用方式](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/file-management/user-file-uri-intro.md#文档类uri的使用方式)。（仅支持安卓跨平台）
-
-**原子化服务API:** 从API version 12开始，该接口支持在原子化服务中使用。
 
 **系统能力**：SystemCapability.FileManagement.UserFileService
 
@@ -203,8 +195,6 @@ save(option: DocumentSaveOptions, callback: AsyncCallback<Array\<string\>>): voi
 
 **注意**：此接口返回的uri数组的具体使用方式参见用户文件uri介绍中的[文档类uri的使用方式](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/file-management/user-file-uri-intro.md#文档类uri的使用方式)。（仅支持安卓跨平台）
 
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力**：SystemCapability.FileManagement.UserFileService
 
 **参数：**
@@ -246,8 +236,6 @@ save(callback: AsyncCallback<Array\<string\>>): void
 通过保存模式拉起documentPicker界面，用户可以保存一个或多个文件。接口采用callback异步返回形式，返回保存文件的uri数组。
 
 **注意**：此接口返回的uri数组的具体使用方式参见用户文件uri介绍中的[文档类uri的使用方式](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/file-management/user-file-uri-intro.md#文档类uri的使用方式)。（仅支持安卓跨平台）
-
-**原子化服务API:** 从API version 12开始，该接口支持在原子化服务中使用。
 
 **系统能力**：SystemCapability.FileManagement.UserFileService
 
@@ -293,8 +281,6 @@ select(option?: AudioSelectOptions): Promise<Array\<string\>>
 通过选择模式拉起audioPicker界面，用户可以选择一个或多个音频文件。接口采用Promise异步返回形式，传入可选参数AudioSelectOptions对象，返回选择音频文件的uri数组。
 
 **注意**：此接口返回的uri数组的具体使用方式参见用户文件uri介绍中的[媒体类uri的使用方式](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/file-management/user-file-uri-intro.md#媒体文件uri介绍)。
-
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
 
 **系统能力**：SystemCapability.FileManagement.UserFileService
 
@@ -420,8 +406,6 @@ save(option?: AudioSaveOptions): Promise<Array\<string\>>
 
 **注意**：此接口返回的uri数组的具体使用方式参见用户文件uri介绍中的[文档类uri的使用方式](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/file-management/user-file-uri-intro.md#文档类uri的使用方式)。（仅支持安卓跨平台）
 
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力**：SystemCapability.FileManagement.UserFileService
 
 **参数：**
@@ -544,8 +528,6 @@ async function example18(context: common.Context) { // 需确保 context 由 UIA
 
 枚举，picker选择的文档类型。
 
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.FileManagement.UserFileService.FolderSelection
 
 | 名称   | 值 | 说明       |
@@ -556,8 +538,6 @@ async function example18(context: common.Context) { // 需确保 context 由 UIA
 ## DocumentSelectOptions
 
 文档选择选项。
-
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
 
 **系统能力：** SystemCapability.FileManagement.UserFileService
 
@@ -572,8 +552,6 @@ async function example18(context: common.Context) { // 需确保 context 由 UIA
 
 文档保存选项。（仅支持安卓跨平台）
 
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.FileManagement.UserFileService
 
 | 名称               | 类型          | 必填 | 说明                                                                   |
@@ -585,8 +563,6 @@ async function example18(context: common.Context) { // 需确保 context 由 UIA
 
 音频选择选项。（仅支持安卓跨平台）
 
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.FileManagement.UserFileService
 
 | 名称            | 类型   | 必填 | 说明                                                  |
@@ -596,8 +572,6 @@ async function example18(context: common.Context) { // 需确保 context 由 UIA
 ## AudioSaveOptions
 
 音频的保存选项。（仅支持安卓跨平台）
-
-**原子化服务API：** 从API version 12开始，该接口支持在原子化服务中使用。
 
 **系统能力：** SystemCapability.FileManagement.UserFileService
 

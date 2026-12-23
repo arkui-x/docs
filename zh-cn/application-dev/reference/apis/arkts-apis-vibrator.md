@@ -34,8 +34,6 @@ startVibration(effect: VibrateEffect, attribute: VibrateAttribute, callback: Asy
 
 **需要权限**：ohos.permission.VIBRATE
 
-**原子化服务API**：从API Version 22开始，该接口支持在原子化服务中使用。
-
 **系统能力**：SystemCapability.Sensors.MiscDevice
 
 **支持平台**：Android、iOS
@@ -188,8 +186,6 @@ startVibration(effect: VibrateEffect, attribute: VibrateAttribute): Promise&lt;v
 根据指定的振动效果和振动属性触发马达振动。使用promise异步回调。
 
 **需要权限**：ohos.permission.VIBRATE
-
-**原子化服务API**：从API Version 22开始，该接口支持在原子化服务中使用。
 
 **系统能力**：SystemCapability.Sensors.MiscDevice
 
@@ -570,8 +566,6 @@ stopVibration(callback: AsyncCallback&lt;void&gt;): void
 
 **需要权限**：ohos.permission.VIBRATE
 
-**原子化服务API**：从API Version 22开始，该接口支持在原子化服务中使用。
-
 **系统能力**：SystemCapability.Sensors.MiscDevice
 
 **支持平台**：Android、iOS
@@ -618,8 +612,6 @@ stopVibration(): Promise&lt;void&gt;
 停止所有模式的马达振动。使用promise异步回调。
 
 **需要权限**：ohos.permission.VIBRATE
-
-**原子化服务API**：从API Version 22开始，该接口支持在原子化服务中使用。
 
 **系统能力**：SystemCapability.Sensors.MiscDevice
 
@@ -731,8 +723,6 @@ stopVibrationSync(): void
 停止任何形式的马达振动。
 
 **需要权限**：ohos.permission.VIBRATE
-
-**原子化服务API**：从API Version 22开始，该接口支持在原子化服务中使用。
 
 **系统能力**：SystemCapability.Sensors.MiscDevice
 
@@ -1344,7 +1334,7 @@ try {
 
 | 类型                                                              | 说明                                                                | Android平台 | iOS平台 |
 |-----------------------------------------------------------------|-------------------------------------------------------------------|---|---|
-| [VibrateTime](#vibratetimesup22sup)                             | 按照指定时长触发马达振动。<br/>**原子化服务API：** 从API Version 22开始，该接口支持在原子化服务中使用。 | 支持        | 支持    |
+| [VibrateTime](#vibratetimesup22sup)                             | 按照指定时长触发马达振动。 | 支持        | 支持    |
 | [VibratePreset](#vibratepresetsup22sup)                         | 按照预置振动类型触发马达振动。                                                   | 支持        | 支持    |
 | [VibrateFromFile](#vibratefromfilesup22sup)                     | 按照自定义振动配置文件触发马达振动。                                                | 支持        | 支持    |
 | [VibrateFromPattern<sup>22+</sup>](#vibratefrompatternsup22sup) | 按照自定义振动效果触发马达振动。                                                  | 支持        | 支持    |
@@ -1352,8 +1342,6 @@ try {
 ## VibrateTime<sup>22+</sup>
 
 指定时长振动类型。
-
-**原子化服务API**：从API Version 22开始，该接口在支持原子化服务中使用。
 
 **系统能力**：SystemCapability.Sensors.MiscDevice
 
@@ -1510,8 +1498,6 @@ try {
 
 马达振动属性。
 
-**原子化服务API**：从API Version 22开始，该接口支持在原子化服务中使用。
-
 **系统能力**：SystemCapability.Sensors.MiscDevice
 
 **支持平台**：Android、iOS
@@ -1519,7 +1505,7 @@ try {
 | 名称                     | 类型                      | 必填 | 说明                                                                                                                                                                                    | Android平台 | iOS平台 |
 |------------------------|-------------------------| ---- |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|---|
 | id                     | number                  | 否   | 马达ID， 默认值为0。                                                                                                                                                                         | 支持        | 支持    |
-| deviceId22+ | number                  | 否   | 设备ID，默认值为-1，表示本地设备，API22以后设备ID可以使用[getVibratorInfoSync](#vibratorgetvibratorinfosyncsup22sup)查询。 **原子化服务API**：从API Version 22开始，该接口支持在原子化服务中使用。| 支持        | 支持    |
+| deviceId22+ | number                  | 否   | 设备ID，默认值为-1，表示本地设备，API22以后设备ID可以使用[getVibratorInfoSync](#vibratorgetvibratorinfosyncsup22sup)查询。| 支持        | 支持    |
 | usage                  | [Usage](#usagesup22sup) | 是   | 马达振动的使用场景。默认值为'unknown'，取值范围只允许在[Usage](#usagesup22sup)提供的类型中选取。                                                                                                                     | 支持        | 支持    |
 
 ## Usage<sup>22+</sup>
@@ -1527,8 +1513,6 @@ try {
 type Usage = 'unknown' | 'alarm' | 'ring' | 'notification' | 'communication' | 'touch' | 'media' | 'physicalFeedback' | 'simulateReality'
 
 振动使用场景。
-
-**原子化服务API**：从API Version 22开始，该接口支持在原子化服务中使用。
 
 **系统能力**：SystemCapability.Sensors.MiscDevice
 

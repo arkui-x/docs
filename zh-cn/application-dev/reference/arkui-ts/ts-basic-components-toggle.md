@@ -15,8 +15,6 @@
 
 Toggle(options: { type: ToggleType, isOn?: boolean })
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数:**
 
 | 参数名 | 参数类型 | 必填   | 参数描述           |
@@ -26,8 +24,6 @@ Toggle(options: { type: ToggleType, isOn?: boolean })
 
 
 ## ToggleType枚举说明
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 | 名称       | 描述                 |
 | -------- | ---------------- |
@@ -41,8 +37,8 @@ Toggle(options: { type: ToggleType, isOn?: boolean })
 
 | 名称                | 参数                           | 参数描述                  |
 | ---------------- | --------------------------- | ---------------------- |
-| selectedColor    | [ResourceColor](ts-types.md#resourcecolor)  | 设置组件打开状态的背景颜色。 <br/>从API version 9开始，该接口支持在ArkTS卡片中使用。|
-| switchPointColor | [ResourceColor](ts-types.md#resourcecolor)  | 设置Switch类型的圆形滑块颜色。<br/>**说明：**<br/>仅对type为ToggleType.Switch生效。<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
+| selectedColor    | [ResourceColor](ts-types.md#resourcecolor)  | 设置组件打开状态的背景颜色。 |
+| switchPointColor | [ResourceColor](ts-types.md#resourcecolor)  | 设置Switch类型的圆形滑块颜色。<br/>**说明：**<br/>仅对type为ToggleType.Switch生效。 |
 
 ## 事件
 
@@ -50,7 +46,7 @@ Toggle(options: { type: ToggleType, isOn?: boolean })
 
 | 名称 | 功能描述 |
 | -------- | -------- |
-| onChange(callback:&nbsp;(isOn:&nbsp;boolean)&nbsp;=&gt;&nbsp;void) | 开关状态切换时触发该事件。 <br/>从API version 9开始，该接口支持在ArkTS卡片中使用。<br/>**说明：** <br/>isOn为true时，代表状态从关切换为开。isOn为false时，代表状态从开切换为关。 |
+| onChange(callback:&nbsp;(isOn:&nbsp;boolean)&nbsp;=&gt;&nbsp;void) | 开关状态切换时触发该事件。 <br/>**说明：** <br/>isOn为true时，代表状态从关切换为开。isOn为false时，代表状态从开切换为关。 |
 
 
 ## 示例

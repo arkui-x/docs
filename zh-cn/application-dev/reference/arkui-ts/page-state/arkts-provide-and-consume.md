@@ -7,11 +7,6 @@
 其中\@Provide装饰的变量是在祖先节点中，可以理解为被“提供”给后代的状态变量。\@Consume装饰的变量是在后代组件中，去“消费（绑定）”祖先节点提供的变量。
 
 
-> **说明：**
->
-> 从API version 9开始，这两个装饰器支持在ArkTS卡片中使用。
-
-
 ## 概述
 
 \@Provide/\@Consume装饰的状态变量有以下特性：
@@ -175,8 +170,6 @@ struct CompA {
 ## 使用场景
 
 在下面的示例是与后代组件双向同步状态\@Provide和\@Consume场景。当分别点击CompA和CompD组件内Button时，reviewVotes 的更改会双向同步在CompA和CompD中。
-
-
 
 ```ts
 @Component

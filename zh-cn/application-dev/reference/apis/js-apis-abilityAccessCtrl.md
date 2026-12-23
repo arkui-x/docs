@@ -22,6 +22,7 @@ createAtManager(): AtManager
 
 **支持平台：** Android、iOS
 
+
 **系统能力：** SystemCapability.Security.AccessToken
 
 **返回值：**
@@ -47,6 +48,7 @@ checkAccessToken(tokenID: number, permissionName: Permissions): Promise&lt;Grant
 校验应用是否授予权限。使用Promise异步回调。当前跨平台上仅支持校验当前应用的自己的授权状态。
 
 **支持平台：** Android、iOS
+
 
 **系统能力：** SystemCapability.Security.AccessToken
 
@@ -97,8 +99,6 @@ checkAccessTokenSync(tokenID: number, permissionName: Permissions): GrantStatus
 
 **支持平台：** Android、iOS
 
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.Security.AccessToken
 
 **参数：**
@@ -133,8 +133,6 @@ console.info(`data->${JSON.stringify(data)}`);
 
 表示授权状态的枚举。
 
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
-
 **系统能力：** SystemCapability.Security.AccessToken
 
 | 名称               |    值 | 说明        | Android平台 | iOS平台 |
@@ -150,8 +148,6 @@ requestPermissionsFromUser(context: Context, permissionList: Array&lt;Permission
 用于拉起弹框请求用户授权。使用callback异步回调。
 
 **支持平台：** Android、iOS
-
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
 
 **系统能力**: SystemCapability.Security.AccessToken
 
@@ -199,8 +195,6 @@ requestPermissionsFromUser(context: Context, permissionList: Array&lt;Permission
 用于拉起弹框请求用户授权。使用promise异步回调。
 
 **支持平台：** Android、iOS
-
-**原子化服务API：** 从API version 11开始，该接口支持在原子化服务中使用。
 
 **系统能力**: SystemCapability.Security.AccessToken
 

@@ -23,7 +23,6 @@ createEffect(source: image.PixelMap): Filter
 
 通过传入的PixelMap创建Filter实例。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -65,7 +64,6 @@ createColorPicker(source: image.PixelMap): Promise\<ColorPicker>
 
 通过传入的PixelMap创建ColorPicker实例，使用Promise异步回调。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -121,7 +119,6 @@ createColorPicker(source: image.PixelMap, region: Array\<number>): Promise\<Colo
 
 通过传入的PixelMap创建选定取色区域的ColorPicker实例，使用Promise异步回调。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -178,7 +175,6 @@ createColorPicker(source: image.PixelMap, callback: AsyncCallback\<ColorPicker>)
 
 通过传入的PixelMap创建ColorPicker实例，使用callback异步回调。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -229,7 +225,6 @@ createColorPicker(source: image.PixelMap, region:Array\<number>, callback: Async
 
 通过传入的PixelMap创建选定取色区域的ColorPicker实例，使用callback异步回调。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -279,7 +274,6 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 
 颜色类，用于保存取色的结果。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -300,7 +294,6 @@ getMainColor(): Promise\<Color>
 
 读取图像主色的颜色值，结果写入[Color](#color)里，使用Promise异步回调。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -346,7 +339,6 @@ getMainColorSync(): Color
 
 读取图像主色的颜色值，结果写入[Color](#color)里，使用同步方式返回。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -391,7 +383,6 @@ getLargestProportionColor(): Color
 
 读取图像占比最多的颜色值，结果写入[Color](#color)里，使用同步方式返回。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -436,7 +427,6 @@ getTopProportionColors(colorCount: number): Array<Color | null>
 
 读取图像占比靠前的颜色值，个数由`colorCount`指定，结果写入[Color](#color)的数组里，使用同步方式返回。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -490,7 +480,6 @@ getHighestSaturationColor(): Color
 
 读取图像饱和度最高的颜色值，结果写入[Color](#color)里，使用同步方式返回。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -535,7 +524,6 @@ getAverageColor(): Color
 
 读取图像平均的颜色值，结果写入[Color](#color)里，使用同步方式返回。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -580,7 +568,6 @@ isBlackOrWhiteOrGrayColor(color: number): boolean
 
 判断图像是否为黑白灰颜色，返回true或false。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -638,7 +625,6 @@ blur(radius: number): Filter
 >
 >  该接口为静态模糊接口，为静态图像提供模糊化效果，如果要对组件进行实时渲染的模糊，可以使用[动态模糊]([../../ui/arkts-blur-effect.md](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/ui/arkts-blur-effect.md))。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -685,6 +671,7 @@ invert(): Filter
 
 将反转效果添加到效果链表中，结果返回效果链表的头节点。
 
+
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
 **返回值：**
@@ -722,6 +709,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 setColorMatrix(colorMatrix: Array\<number>): Filter
 
 将自定义效果添加到效果链表中，结果返回效果链表的头节点。
+
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -780,7 +768,6 @@ brightness(bright: number): Filter
 
 将高亮效果添加到效果链表中，结果返回效果链表的头节点。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -827,7 +814,6 @@ grayscale(): Filter
 
 将灰度效果添加到效果链表中，结果返回效果链表的头节点。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -867,7 +853,6 @@ getEffectPixelMap(): Promise<image.PixelMap>
 
 获取已添加链表效果的源图像的image.PixelMap，使用Promise异步回调。
 
-**卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -909,6 +894,7 @@ getPixelMap(): image.PixelMap
 > **说明：**
 >
 > 此接口从API version 9开始支持，从API version 11开始废弃，推荐使用[getEffectPixelMap](#geteffectpixelmap11)。
+
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 

@@ -16,8 +16,6 @@
 
 以下示例展示了自定义组件的基本用法。
 
-
-
 ```ts
 @Component
 struct HelloComponent {
@@ -38,8 +36,6 @@ struct HelloComponent {
 
 
 HelloComponent可以在其他自定义组件中的build()函数中多次创建，实现自定义组件的重用。
-
-
 
 ```ts
 @Entry
@@ -81,10 +77,6 @@ struct ParentComponent {
   > 自定义组件名、类名、函数名不能和系统组件名相同。
 
 - \@Component：\@Component装饰器仅能装饰struct关键字声明的数据结构。struct被\@Component装饰后具备组件化的能力，需要实现build方法描述UI，一个struct只能被一个\@Component装饰。
-  > **说明：**
-  >
-  > 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
-
   ```ts
   @Component
   struct MyComponent {
@@ -105,7 +97,6 @@ struct ParentComponent {
 
   > **说明：**
   >
-  > 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
   >
   > 从API version 10开始，\@Entry可以接受一个可选的[LocalStorage](arkts-localstorage.md)的参数或者一个可选的[EntryOptions](#entryOptions)参数。
 
@@ -134,10 +125,6 @@ struct ParentComponent {
 
 
 - \@Recycle：\@Recycle装饰的自定义组件具备可复用能力
-
-  > **说明：**
-  >
-  > 从API version 10开始，该装饰器支持在ArkTS卡片中使用。
 
   ```ts
   @Recycle

@@ -7,11 +7,6 @@
 在状态变量相关装饰器中，\@State是最基础的，使变量拥有状态属性的装饰器，它也是大部分状态变量的数据源。
 
 
-> **说明：**
->
-> 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
-
-
 ## 概述
 
 \@State装饰的变量，与声明式范式中的其他被装饰变量一样，是私有的，只能从组件内部访问，在声明时必须指定其类型和本地初始化。初始化也可选择使用命名参数机制从父组件完成初始化。
@@ -235,8 +230,6 @@ struct MyComponent {
 - 自定义组件MyComponent定义了被\@State装饰的状态变量count和title，其中title的类型为自定义类Model。如果count或title的值发生变化，则查询MyComponent中使用该状态变量的UI组件，并进行重新渲染。
 
 - EntryComponent中有多个MyComponent组件实例，第一个MyComponent内部状态的更改不会影响第二个MyComponent。
-
-
 
 ```ts
 class Model {

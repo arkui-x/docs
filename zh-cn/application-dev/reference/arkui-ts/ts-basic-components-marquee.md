@@ -17,8 +17,6 @@
 
 Marquee(value: { start: boolean, step?: number, loop?: number, fromStart?: boolean, src: string })
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数名 | 参数类型 | 必填 | 参数描述 |
@@ -33,15 +31,15 @@ Marquee(value: { start: boolean, step?: number, loop?: number, fromStart?: boole
 除支持文本通用属性：fontColor、fontSize、fontWeight、fontFamily外，还支持以下属性：
 | 名称       | 参数类型 | 描述                                                         |
 | ---------- | -------- | ------------------------------------------------------------ |
-| allowScale | boolean  | 是否允许文本缩放。<br/>暂不支持该接口。<br/>默认值：false<br/> |
+| allowScale | boolean  | 是否允许文本缩放。<br/>暂不支持该接口。<br/>默认值：false|
 
 ## 事件
 
 | 名称 | 功能描述 |
 | -------- | -------- |
-| onStart(event:&nbsp;()&nbsp;=&gt;&nbsp;void) | 开始滚动时触发回调。<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| onBounce(event:&nbsp;()&nbsp;=&gt;&nbsp;void) | 完成一次滚动时触发，若循环次数不为1，则该事件会多次触发。<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| onFinish(event:&nbsp;()&nbsp;=&gt;&nbsp;void) | 滚动全部循环次数完成时触发回调。<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
+| onStart(event:&nbsp;()&nbsp;=&gt;&nbsp;void) | 开始滚动时触发回调。 |
+| onBounce(event:&nbsp;()&nbsp;=&gt;&nbsp;void) | 完成一次滚动时触发，若循环次数不为1，则该事件会多次触发。 |
+| onFinish(event:&nbsp;()&nbsp;=&gt;&nbsp;void) | 滚动全部循环次数完成时触发回调。 |
 
 
 ## 示例
