@@ -8,7 +8,7 @@
 
 - ### ArkUI-X
 
-  ArkUI-X extends the ArkUI framework to multiple OS platforms. Currently, it supports OpenHarmony, HarmonyOS, Android, and iOS. More OS platforms will be supported in the future. With ArkUI-X, you can use a set of main code to develop high-performance applications supporting multiple platforms.
+  ArkUI-X extends the ArkUI framework to multiple OS platforms. Currently, it supports HarmonyOS, Android, and iOS. More OS platforms will be supported in the future. With ArkUI-X, you can use a set of main code to develop high-performance applications supporting multiple platforms.
 
 - ### ACE
 
