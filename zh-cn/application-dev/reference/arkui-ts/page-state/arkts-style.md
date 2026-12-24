@@ -7,11 +7,6 @@
 \@Styles装饰器可以将多条样式设置提炼成一个方法，直接在组件声明的位置调用。通过\@Styles装饰器可以快速定义并复用自定义样式。用于快速定义并复用自定义样式。
 
 
-> **说明：**
->
-> 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
-
-
 ## 装饰器使用说明
 
 - 当前\@Styles仅支持[通用属性](../ts-universal-attributes-size.md)和[通用事件](../ts-universal-events-click.md)。
@@ -63,8 +58,6 @@
 ## 使用场景
 
 以下示例中演示了组件内\@Styles和全局\@Styles的用法。
-
-
 
 ```ts
 // 定义在全局的@Styles封装的样式

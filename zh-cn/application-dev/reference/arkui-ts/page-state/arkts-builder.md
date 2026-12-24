@@ -7,11 +7,6 @@
 为了简化语言，我们将\@Builder装饰的函数也称为“自定义构建函数”。
 
 
-> **说明：**
->
-> 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
-
-
 ## 装饰器使用说明
 
 
@@ -79,8 +74,6 @@ MyGlobalBuilderFunction()
 ```ts
 ABuilder( $$ : { paramA1: string, paramB1 : string } );
 ```
-
-
 
 ```ts
 @Builder function ABuilder($$: { paramA1: string }) {

@@ -6,9 +6,6 @@
 >
 > 该组件从API Version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
 
-
-
-
 ## 子组件
 
 无
@@ -17,8 +14,6 @@
 ## 接口
 
 DataPanel(options:{values: number[], max?: number, type?: DataPanelType})
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数:**
 
@@ -30,8 +25,6 @@ DataPanel(options:{values: number[], max?: number, type?: DataPanelType})
 
 
 ## DataPanelType枚举说明
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 | 名称 | 描述 |
 | -------| ------------ |
@@ -80,8 +73,6 @@ LinearGradient(colorStops: ColorStop[])
 | ------------- | ------- | ---- | -------- |
 | color | [ResourceColor](ts-types.md#resourcecolor) | 是 | 颜色值。|
 | offset | [Length](ts-types.md#length) | 是 | 渐变色断点（0~1之间的比例值，若数据值小于0则置为0，若数据值大于1则置为1）。<br>**说明：** <br/>若传入字符串类型且内容为数字，则转换为对应的数值。<br/>例如'10vp'转换为10，'10%'转换为0.1。 |
-
-
 
 ## 示例
 

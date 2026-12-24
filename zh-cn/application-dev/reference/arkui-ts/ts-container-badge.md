@@ -24,8 +24,6 @@ Badge(value: {count: number, position?: BadgePosition \| Position, maxCount?: nu
 
 创建数字标记组件。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数名 | 参数类型 | 必填 | 参数描述 |
@@ -41,8 +39,6 @@ Badge(value: {value: string, position?: BadgePosition \| Position, style: BadgeS
 
 根据字符串创建标记组件。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数名 | 参数类型 | 必填 | 默认值 | 参数描述 |
@@ -53,8 +49,6 @@ Badge(value: {value: string, position?: BadgePosition \| Position, style: BadgeS
 
 ## BadgePosition枚举说明
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 | 名称 | 描述 |
 | -------- | -------- |
 | RightTop | 圆点显示在右上角。 |
@@ -62,8 +56,6 @@ Badge(value: {value: string, position?: BadgePosition \| Position, style: BadgeS
 | Left | 圆点显示在左侧纵向居中。 |
 
 ## BadgeStyle对象说明
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 | 名称                      | 类型                                                         | 必填 | 描述                                                         |
 | ------------------------- | ------------------------------------------------------------ | ---- | ------------------------------------------------------------ |

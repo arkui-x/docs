@@ -14,8 +14,6 @@ setTransform(transform?: Matrix2D): void
 
 使用Matrix2D对象作为参数、对当前CanvasPattern进行矩阵变换。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数      | 类型                                                  | 必填 | 默认值 | 描述       |

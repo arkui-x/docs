@@ -6,16 +6,11 @@
 > 
 >  从 API Version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
 
-
-
 ## addColorStop
 
 addColorStop(offset: number, color: string): void
 
 设置渐变断点值，包括偏移和颜色。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 
 **参数：**
 

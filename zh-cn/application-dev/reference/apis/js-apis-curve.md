@@ -263,8 +263,6 @@ interpolate(fraction) {
 private curve = Curves.customCurve(this.interpolate) // 创建一个用户自定义插值曲线
 ```
 
-
-
 ## ICurve
 
 
@@ -273,8 +271,6 @@ private curve = Curves.customCurve(this.interpolate) // 创建一个用户自定
 interpolate(fraction:&nbsp;number): number
 
 插值曲线的插值计算函数，可以通过传入的归一化时间参数返回当前的插值
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 

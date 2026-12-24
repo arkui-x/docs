@@ -6,13 +6,9 @@
 >
 > 从API Version 8开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
 
-
-
 ## 接口
 
 CanvasRenderingContext2D(settings?: RenderingContextSettings)
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 
@@ -27,8 +23,6 @@ RenderingContextSettings(antialias?: boolean)
 
 用来配置CanvasRenderingContext2D对象的参数，包括是否开启抗锯齿。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数名       | 参数类型    | 必填   | 参数描述                          |
@@ -40,28 +34,28 @@ RenderingContextSettings(antialias?: boolean)
 
 | 名称                                                  | 类型                                                         | 描述                                                         |
 | ----------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| [fillStyle](#fillstyle)                               | string \| number<sup>10+</sup> \|<br/>[CanvasGradient](ts-components-canvas-canvasgradient.md) \|<br/>[CanvasPattern](ts-components-canvas-canvaspattern.md#canvaspattern) | 指定绘制的填充色。<br/>-&nbsp;类型为string时，表示设置填充区域的颜色。<br/>默认值：'black'<br/>- 类型为number时，表示设置填充区域的颜色。<br/>默认值：'#000000'<br/>-&nbsp;类型为CanvasGradient时，表示渐变对象，使用[createLinearGradient](#createlineargradient)方法创建。<br/>-&nbsp;类型为CanvasPattern时，使用[createPattern](#createpattern)方法创建。<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
+| [fillStyle](#fillstyle)                               | string \| number<sup>10+</sup> \|<br/>[CanvasGradient](ts-components-canvas-canvasgradient.md) \|<br/>[CanvasPattern](ts-components-canvas-canvaspattern.md#canvaspattern) | 指定绘制的填充色。<br/>-&nbsp;类型为string时，表示设置填充区域的颜色。<br/>默认值：'black'<br/>- 类型为number时，表示设置填充区域的颜色。<br/>默认值：'#000000'<br/>-&nbsp;类型为CanvasGradient时，表示渐变对象，使用[createLinearGradient](#createlineargradient)方法创建。<br/>-&nbsp;类型为CanvasPattern时，使用[createPattern](#createpattern)方法创建。 |
 | [lineWidth](#linewidth)                               | number                                                       | 设置绘制线条的宽度。<br/>默认值：1(px)                               |
-| [strokeStyle](#strokestyle)                           | string \| number<sup>10+</sup> \|<br/>[CanvasGradient](ts-components-canvas-canvasgradient.md) \|<br/>[CanvasPattern](ts-components-canvas-canvaspattern.md#canvaspattern) | 设置描边的颜色。<br/>-&nbsp;类型为string时，表示设置描边使用的颜色。<br/>默认值：'black'<br/>- 类型为number时，表示设置描边使用的颜色。<br/>默认值：'#000000'<br/>-&nbsp;类型为CanvasGradient时，表示渐变对象，使用[createLinearGradient](#createlineargradient)方法创建。<br/>-&nbsp;类型为CanvasPattern时，使用[createPattern](#createpattern)方法创建。<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [lineCap](#linecap)                                   | CanvasLineCap                                                | 指定线端点的样式，可选值为：<br/>-&nbsp;'butt'：线端点以方形结束。<br/>-&nbsp;'round'：线端点以圆形结束。<br/>-&nbsp;'square'：线端点以方形结束，该样式下会增加一个长度和线段厚度相同，宽度是线段厚度一半的矩形。<br/>默认值：'butt'<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [lineJoin](#linejoin)                                 | CanvasLineJoin                                               | 指定线段间相交的交点样式，可选值为：<br/>-&nbsp;'round'：在线段相连处绘制一个扇形，扇形的圆角半径是线段的宽度。<br/>-&nbsp;'bevel'：在线段相连处使用三角形为底填充，&nbsp;每个部分矩形拐角独立。<br/>-&nbsp;'miter'：在相连部分的外边缘处进行延伸，使其相交于一点，形成一个菱形区域，该属性可以通过设置miterLimit属性展现效果。<br/>默认值：'miter'<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [miterLimit](#miterlimit)                             | number                                                       | 设置斜接面限制值，该值指定了线条相交处内角和外角的距离。  <br/>默认值：10<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [font](#font)                                         | string                                                       | 设置文本绘制中的字体样式。<br/>语法：ctx.font='font-size&nbsp;font-family'<br/>-&nbsp;font-size(可选)，指定字号和行高，单位支持px和vp。<br/>-&nbsp;font-family(可选)，指定字体系列。<br/>语法：ctx.font='font-style&nbsp;font-weight&nbsp;font-size&nbsp;font-family'<br/>-&nbsp;font-style(可选)，用于指定字体样式，支持如下几种样式：'normal','italic'。<br/>-&nbsp;font-weight(可选)，用于指定字体的粗细，支持如下几种类型：'normal',&nbsp;'bold',&nbsp;'bolder',&nbsp;'lighter',&nbsp;100,&nbsp;200,&nbsp;300,&nbsp;400,&nbsp;500,&nbsp;600,&nbsp;700,&nbsp;800,&nbsp;900。<br/>-&nbsp;font-size(可选)，指定字号和行高，单位支持px、vp。使用时需要添加单位。<br/>-&nbsp;font-family(可选)，指定字体系列，支持如下几种类型：'sans-serif',&nbsp;'serif',&nbsp;'monospace'。<br/>默认值：'normal normal 14px sans-serif'<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [textAlign](#textalign)                               | CanvasTextAlign                                              | 设置文本绘制中的文本对齐方式，可选值为：<br/>-&nbsp;'left'：文本左对齐。<br/>-&nbsp;'right'：文本右对齐。<br/>-&nbsp;'center'：文本居中对齐。<br/>-&nbsp;'start'：文本对齐界线开始的地方。<br/>-&nbsp;'end'：文本对齐界线结束的地方。<br/>ltr布局模式下'start'和'left'一致，rtl布局模式下'start'和'right'一致·。<br/>默认值：'left'<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [textBaseline](#textbaseline)                         | CanvasTextBaseline                                           | 设置文本绘制中的水平对齐方式，可选值为：<br/>-&nbsp;'alphabetic'：文本基线是标准的字母基线。<br/>-&nbsp;'top'：文本基线在文本块的顶部。<br/>-&nbsp;'hanging'：文本基线是悬挂基线。<br/>-&nbsp;'middle'：文本基线在文本块的中间。<br/>-&nbsp;'ideographic'：文字基线是表意字基线；如果字符本身超出了alphabetic基线，那么ideograhpic基线位置在字符本身的底部。<br/>-&nbsp;'bottom'：文本基线在文本块的底部。&nbsp;与ideographic基线的区别在于ideographic基线不需要考虑下行字母。<br/>默认值：'alphabetic'<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [globalAlpha](#globalalpha)                           | number                                                       | 设置透明度，0.0为完全透明，1.0为完全不透明。<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [lineDashOffset](#linedashoffset)                     | number                                                       | 设置画布的虚线偏移量，精度为float。    <br/>默认值：0.0<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [globalCompositeOperation](#globalcompositeoperation) | string                                                       | 设置合成操作的方式。类型字段可选值有'source-over'，'source-atop'，'source-in'，'source-out'，'destination-over'，'destination-atop'，'destination-in'，'destination-out'，'lighter'，'copy'，'xor'。<br/>默认值：'source-over'<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [shadowBlur](#shadowblur)                             | number                                                       | 设置绘制阴影时的模糊级别，值越大越模糊，精度为float。   <br/>默认值：0.0<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [shadowColor](#shadowcolor)                           | string                                                       | 设置绘制阴影时的阴影颜色。<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [shadowOffsetX](#shadowoffsetx)                       | number                                                       | 设置绘制阴影时和原有对象的水平偏移值。<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [shadowOffsetY](#shadowoffsety)                       | number                                                       | 设置绘制阴影时和原有对象的垂直偏移值。<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [imageSmoothingEnabled](#imagesmoothingenabled)       | boolean                                                      | 用于设置绘制图片时是否进行图像平滑度调整，true为启用，false为不启用。 <br/>默认值：true<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [height](#height)                                     | number                                                       | 组件高度。 <br/>单位：vp<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [width](#width)                                       | number                                                       | 组件宽度。 <br/>单位：vp<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [imageSmoothingQuality](#imagesmoothingquality)       |[ImageSmoothingQuality](ts-appendix-enums.md#imagesmoothingquality8)     | imageSmoothingEnabled为true时，用于设置图像平滑度。<br/>默认值：ImageSmoothingQuality.low<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [direction](#direction)                               | [CanvasDirection](ts-appendix-enums.md#canvasdirection8)    | 用于设置绘制文字时使用的文字方向。<br/>默认值：CanvasDirection.inherit<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
-| [filter](#filter)                                     | string                                                       | 用于设置图像的滤镜。支持的滤镜效果如下：<br/>- 'none': 无滤镜效果<br/>- 'blur'：给图像设置高斯模糊<br/>- 'brightness'：给图片应用一种线性乘法，使其看起来更亮或更暗<br/>- 'contrast'：调整图像的对比度<br/>- 'grayscale'：将图像转换为灰度图像<br/>- 'hue-rotate'：给图像应用色相旋转<br/>- 'invert'：反转输入图像<br/>- 'opacity'：转化图像的透明程度<br/>- 'saturate'：转换图像饱和度<br/>- 'sepia'：将图像转换为深褐色<br/>默认值：'none'<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
+| [strokeStyle](#strokestyle)                           | string \| number<sup>10+</sup> \|<br/>[CanvasGradient](ts-components-canvas-canvasgradient.md) \|<br/>[CanvasPattern](ts-components-canvas-canvaspattern.md#canvaspattern) | 设置描边的颜色。<br/>-&nbsp;类型为string时，表示设置描边使用的颜色。<br/>默认值：'black'<br/>- 类型为number时，表示设置描边使用的颜色。<br/>默认值：'#000000'<br/>-&nbsp;类型为CanvasGradient时，表示渐变对象，使用[createLinearGradient](#createlineargradient)方法创建。<br/>-&nbsp;类型为CanvasPattern时，使用[createPattern](#createpattern)方法创建。 |
+| [lineCap](#linecap)                                   | CanvasLineCap                                                | 指定线端点的样式，可选值为：<br/>-&nbsp;'butt'：线端点以方形结束。<br/>-&nbsp;'round'：线端点以圆形结束。<br/>-&nbsp;'square'：线端点以方形结束，该样式下会增加一个长度和线段厚度相同，宽度是线段厚度一半的矩形。<br/>默认值：'butt' |
+| [lineJoin](#linejoin)                                 | CanvasLineJoin                                               | 指定线段间相交的交点样式，可选值为：<br/>-&nbsp;'round'：在线段相连处绘制一个扇形，扇形的圆角半径是线段的宽度。<br/>-&nbsp;'bevel'：在线段相连处使用三角形为底填充，&nbsp;每个部分矩形拐角独立。<br/>-&nbsp;'miter'：在相连部分的外边缘处进行延伸，使其相交于一点，形成一个菱形区域，该属性可以通过设置miterLimit属性展现效果。<br/>默认值：'miter' |
+| [miterLimit](#miterlimit)                             | number                                                       | 设置斜接面限制值，该值指定了线条相交处内角和外角的距离。  <br/>默认值：10 |
+| [font](#font)                                         | string                                                       | 设置文本绘制中的字体样式。<br/>语法：ctx.font='font-size&nbsp;font-family'<br/>-&nbsp;font-size(可选)，指定字号和行高，单位支持px和vp。<br/>-&nbsp;font-family(可选)，指定字体系列。<br/>语法：ctx.font='font-style&nbsp;font-weight&nbsp;font-size&nbsp;font-family'<br/>-&nbsp;font-style(可选)，用于指定字体样式，支持如下几种样式：'normal','italic'。<br/>-&nbsp;font-weight(可选)，用于指定字体的粗细，支持如下几种类型：'normal',&nbsp;'bold',&nbsp;'bolder',&nbsp;'lighter',&nbsp;100,&nbsp;200,&nbsp;300,&nbsp;400,&nbsp;500,&nbsp;600,&nbsp;700,&nbsp;800,&nbsp;900。<br/>-&nbsp;font-size(可选)，指定字号和行高，单位支持px、vp。使用时需要添加单位。<br/>-&nbsp;font-family(可选)，指定字体系列，支持如下几种类型：'sans-serif',&nbsp;'serif',&nbsp;'monospace'。<br/>默认值：'normal normal 14px sans-serif' |
+| [textAlign](#textalign)                               | CanvasTextAlign                                              | 设置文本绘制中的文本对齐方式，可选值为：<br/>-&nbsp;'left'：文本左对齐。<br/>-&nbsp;'right'：文本右对齐。<br/>-&nbsp;'center'：文本居中对齐。<br/>-&nbsp;'start'：文本对齐界线开始的地方。<br/>-&nbsp;'end'：文本对齐界线结束的地方。<br/>ltr布局模式下'start'和'left'一致，rtl布局模式下'start'和'right'一致·。<br/>默认值：'left' |
+| [textBaseline](#textbaseline)                         | CanvasTextBaseline                                           | 设置文本绘制中的水平对齐方式，可选值为：<br/>-&nbsp;'alphabetic'：文本基线是标准的字母基线。<br/>-&nbsp;'top'：文本基线在文本块的顶部。<br/>-&nbsp;'hanging'：文本基线是悬挂基线。<br/>-&nbsp;'middle'：文本基线在文本块的中间。<br/>-&nbsp;'ideographic'：文字基线是表意字基线；如果字符本身超出了alphabetic基线，那么ideograhpic基线位置在字符本身的底部。<br/>-&nbsp;'bottom'：文本基线在文本块的底部。&nbsp;与ideographic基线的区别在于ideographic基线不需要考虑下行字母。<br/>默认值：'alphabetic' |
+| [globalAlpha](#globalalpha)                           | number                                                       | 设置透明度，0.0为完全透明，1.0为完全不透明。 |
+| [lineDashOffset](#linedashoffset)                     | number                                                       | 设置画布的虚线偏移量，精度为float。    <br/>默认值：0.0 |
+| [globalCompositeOperation](#globalcompositeoperation) | string                                                       | 设置合成操作的方式。类型字段可选值有'source-over'，'source-atop'，'source-in'，'source-out'，'destination-over'，'destination-atop'，'destination-in'，'destination-out'，'lighter'，'copy'，'xor'。<br/>默认值：'source-over' |
+| [shadowBlur](#shadowblur)                             | number                                                       | 设置绘制阴影时的模糊级别，值越大越模糊，精度为float。   <br/>默认值：0.0 |
+| [shadowColor](#shadowcolor)                           | string                                                       | 设置绘制阴影时的阴影颜色。 |
+| [shadowOffsetX](#shadowoffsetx)                       | number                                                       | 设置绘制阴影时和原有对象的水平偏移值。 |
+| [shadowOffsetY](#shadowoffsety)                       | number                                                       | 设置绘制阴影时和原有对象的垂直偏移值。 |
+| [imageSmoothingEnabled](#imagesmoothingenabled)       | boolean                                                      | 用于设置绘制图片时是否进行图像平滑度调整，true为启用，false为不启用。 <br/>默认值：true |
+| [height](#height)                                     | number                                                       | 组件高度。 <br/>单位：vp |
+| [width](#width)                                       | number                                                       | 组件宽度。 <br/>单位：vp |
+| [imageSmoothingQuality](#imagesmoothingquality)       |[ImageSmoothingQuality](ts-appendix-enums.md#imagesmoothingquality8)     | imageSmoothingEnabled为true时，用于设置图像平滑度。<br/>默认值：ImageSmoothingQuality.low |
+| [direction](#direction)                               | [CanvasDirection](ts-appendix-enums.md#canvasdirection8)    | 用于设置绘制文字时使用的文字方向。<br/>默认值：CanvasDirection.inherit |
+| [filter](#filter)                                     | string                                                       | 用于设置图像的滤镜。支持的滤镜效果如下：<br/>- 'none': 无滤镜效果<br/>- 'blur'：给图像设置高斯模糊<br/>- 'brightness'：给图片应用一种线性乘法，使其看起来更亮或更暗<br/>- 'contrast'：调整图像的对比度<br/>- 'grayscale'：将图像转换为灰度图像<br/>- 'hue-rotate'：给图像应用色相旋转<br/>- 'invert'：反转输入图像<br/>- 'opacity'：转化图像的透明程度<br/>- 'saturate'：转换图像饱和度<br/>- 'sepia'：将图像转换为深褐色<br/>默认值：'none' |
 
 > **说明：**
 >
@@ -860,8 +854,6 @@ fillRect(x: number, y: number, w: number, h: number): void
 
 填充一个矩形。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数     | 类型     | 必填   | 默认值  | 说明            |
@@ -906,8 +898,6 @@ strokeRect(x: number, y: number, w: number, h: number): void
 
 绘制具有边框的矩形，矩形内部不填充。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数   | 类型     | 必填   | 默认值  | 说明           |
@@ -951,8 +941,6 @@ strokeRect(x: number, y: number, w: number, h: number): void
 clearRect(x: number, y: number, w: number, h: number): void
 
 删除指定区域内的绘制内容。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 
@@ -1000,8 +988,6 @@ fillText(text: string, x: number, y: number, maxWidth?: number): void
 
 绘制填充类文本。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数       | 类型     | 必填   | 默认值  | 说明              |
@@ -1046,8 +1032,6 @@ fillText(text: string, x: number, y: number, maxWidth?: number): void
 strokeText(text: string, x: number, y: number, maxWidth?:number): void
 
 绘制描边类文本。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 
@@ -1094,8 +1078,6 @@ measureText(text: string): TextMetrics
 
 该方法返回一个文本测算的对象，通过该对象可以获取指定文本的宽度值。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数   | 类型     | 必填   | 默认值  | 说明         |
@@ -1106,7 +1088,7 @@ measureText(text: string): TextMetrics
 
 | 类型          | 说明                                       |
 | ----------- | ---------------------------------------- |
-| TextMetrics | 文本的尺寸信息。<br/>从API version 9开始，该接口支持在ArkTS卡片中使用。 |
+| TextMetrics | 文本的尺寸信息。 |
 
 **TextMetrics类型描述:**
 
@@ -1166,8 +1148,6 @@ stroke(path?: Path2D): void
 
 进行边框绘制操作。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数   | 类型                                       | 必填   | 默认值  | 描述           |
@@ -1214,8 +1194,6 @@ beginPath(): void
 
 创建一个新的绘制路径。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **示例：**
 
   ```ts
@@ -1255,8 +1233,6 @@ beginPath(): void
 moveTo(x: number, y: number): void
 
 路径从当前点移动到指定点。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 
@@ -1303,8 +1279,6 @@ lineTo(x: number, y: number): void
 
 从当前点到指定点进行路径连接。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数   | 类型     | 必填   | 默认值  | 描述        |
@@ -1350,8 +1324,6 @@ closePath(): void
 
 结束当前路径形成一个封闭路径。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **示例：**
 
   ```ts
@@ -1391,8 +1363,6 @@ closePath(): void
 createPattern(image: ImageBitmap, repetition: string | null): CanvasPattern | null
 
 通过指定图像和重复方式创建图片填充的模板。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 
@@ -1447,8 +1417,6 @@ bezierCurveTo(cp1x: number, cp1y: number, cp2x: number, cp2y: number, x: number,
 
 创建三次贝赛尔曲线的路径。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数   | 类型     | 必填   | 默认值  | 描述             |
@@ -1498,8 +1466,6 @@ quadraticCurveTo(cpx: number, cpy: number, x: number, y: number): void
 
 创建二次贝赛尔曲线的路径。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数   | 类型     | 必填   | 默认值  | 描述          |
@@ -1546,8 +1512,6 @@ quadraticCurveTo(cpx: number, cpy: number, x: number, y: number): void
 arc(x: number, y: number, radius: number, startAngle: number, endAngle: number, counterclockwise?: boolean): void
 
 绘制弧线路径。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 
@@ -1597,8 +1561,6 @@ arcTo(x1: number, y1: number, x2: number, y2: number, radius: number): void
 
 依据圆弧经过的点和圆弧半径创建圆弧路径。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数     | 类型     | 必填   | 默认值  | 描述              |
@@ -1645,8 +1607,6 @@ arcTo(x1: number, y1: number, x2: number, y2: number, radius: number): void
 ellipse(x: number, y: number, radiusX: number, radiusY: number, rotation: number, startAngle: number, endAngle: number, counterclockwise?: boolean): void
 
 在规定的矩形区域绘制一个椭圆。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 
@@ -1698,8 +1658,6 @@ rect(x: number, y: number, w: number, h: number): void
 
 创建矩形路径。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数   | 类型     | 必填   | 默认值  | 描述            |
@@ -1745,8 +1703,6 @@ fill(fillRule?: CanvasFillRule): void
 
 对封闭路径进行填充。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数:** 
 
 | 参数       | 类型             | 必填   | 默认值       | 描述                                       |
@@ -1787,8 +1743,6 @@ fill(fillRule?: CanvasFillRule): void
 fill(path: Path2D, fillRule?: CanvasFillRule): void
 
 对封闭路径进行填充。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数:** 
 
@@ -1843,8 +1797,6 @@ clip(fillRule?: CanvasFillRule): void
 
 设置当前路径为剪切路径。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数:** 
 
 | 参数       | 类型             | 必填   | 默认值       | 描述                                       |
@@ -1887,8 +1839,6 @@ clip(fillRule?: CanvasFillRule): void
 clip(path: Path2D, fillRule?: CanvasFillRule): void
 
 设置当前路径为剪切路径
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数:** 
 
@@ -1942,16 +1892,11 @@ resetTransform(): void
 
 使用单位矩阵重新设置当前变形。该接口为空接口。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
-
 ### rotate
 
 rotate(angle: number): void
 
 针对当前坐标轴进行顺时针旋转。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 
@@ -1994,8 +1939,6 @@ rotate(angle: number): void
 scale(x: number, y: number): void
 
 设置canvas画布的缩放变换属性，后续的绘制操作将按照缩放比例进行缩放。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 
@@ -2041,8 +1984,6 @@ scale(x: number, y: number): void
 transform(a: number, b: number, c: number, d: number, e: number, f: number): void
 
 transform方法对应一个变换矩阵，想对一个图形进行变化的时候，只要设置此变换矩阵相应的参数，对图形的各个定点的坐标分别乘以这个矩阵，就能得到新的定点的坐标。矩阵变换效果可叠加。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 > **说明：**
 > 变换后的坐标计算方式（x和y为变换前坐标，x'和y'为变换后坐标）：
@@ -2104,8 +2045,6 @@ setTransform(a: number, b: number, c: number, d: number, e: number, f: number): 
 
 setTransform方法使用的参数和transform()方法相同，但setTransform()方法会重置现有的变换矩阵并创建新的变换矩阵。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数   | 类型     | 必填   | 默认值  | 描述                   |
@@ -2155,8 +2094,6 @@ setTransform(transform?: Matrix2D): void
 
 以Matrix2D对象为模板重置现有的变换矩阵并创建新的变换矩阵。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数        | 类型                                       | 必填   | 默认值  | 描述    |
@@ -2168,8 +2105,6 @@ setTransform(transform?: Matrix2D): void
 getTransform(): Matrix2D
 
 获取当前被应用到上下文的转换矩阵。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **返回值：**
 
@@ -2229,8 +2164,6 @@ translate(x: number, y: number): void
 
 移动当前坐标系的原点。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数   | 类型     | 必填   | 默认值  | 描述       |
@@ -2278,8 +2211,6 @@ drawImage(image: ImageBitmap | PixelMap, dx: number, dy: number, dw: number, dh:
 drawImage(image: ImageBitmap | PixelMap, sx: number, sy: number, sw: number, sh: number, dx: number, dy: number, dw: number, dh: number):void
 
 进行图像绘制。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用，卡片中不支持PixelMap对象。
 
 **参数：**
 
@@ -2332,8 +2263,6 @@ createImageData(sw: number, sh: number): ImageData
 
 创建新的ImageData 对象，请参考[ImageData](ts-components-canvas-imagedata.md)。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数   | 类型     | 必填   | 默认   | 描述            |
@@ -2345,8 +2274,6 @@ createImageData(sw: number, sh: number): ImageData
 createImageData(imageData: ImageData): ImageData
 
 创建新的ImageData 对象，请参考[ImageData](ts-components-canvas-imagedata.md)。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 
@@ -2387,8 +2314,6 @@ getPixelMap(sx: number, sy: number, sw: number, sh: number): PixelMap
 getImageData(sx: number, sy: number, sw: number, sh: number): ImageData
 
 以当前canvas指定区域内的像素创建[ImageData](ts-components-canvas-imagedata.md)对象。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 
@@ -2446,8 +2371,6 @@ putImageData(imageData: ImageData, dx: number | string, dy: number | string, dir
 
 使用[ImageData](ts-components-canvas-imagedata.md)数据填充新的矩形区域。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：**
 
 | 参数          | 类型                                       | 必填   | 默认值          | 描述                            |
@@ -2502,8 +2425,6 @@ setLineDash(segments: number[]): void
 
 设置画布的虚线样式。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：** 
 
 | 参数       | 类型       | 描述                  |
@@ -2546,8 +2467,6 @@ setLineDash(segments: number[]): void
 getLineDash(): number[]
 
 获得当前画布的虚线样式。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **返回值：** 
 
@@ -2604,8 +2523,6 @@ transferFromImageBitmap(bitmap: ImageBitmap): void
 
 显示给定的ImageBitmap对象。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：** 
 
 | 参数     | 类型                                       | 描述                 |
@@ -2656,8 +2573,6 @@ toDataURL(type?: string, quality?: number): string
 
 生成一个包含图片展示的URL。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **参数：** 
 
 | 参数名     | 参数类型   | 必填   | 描述                                       |
@@ -2704,8 +2619,6 @@ restore(): void
 
 对保存的绘图上下文进行恢复。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **示例：**
 
   ```ts
@@ -2744,8 +2657,6 @@ save(): void
 
 将当前状态放入栈中，保存canvas的全部状态，通常在需要保存绘制状态时调用。
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 **示例：**
 
   ```ts
@@ -2783,8 +2694,6 @@ save(): void
 createLinearGradient(x0: number, y0: number, x1: number, y1: number): void
 
 创建一个线性渐变色。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 
@@ -2834,8 +2743,6 @@ createLinearGradient(x0: number, y0: number, x1: number, y1: number): void
 createRadialGradient(x0: number, y0: number, r0: number, x1: number, y1: number, r1: number): void
 
 创建一个径向渐变色。
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 **参数：**
 
@@ -2931,8 +2838,6 @@ struct CanvasExample {
 
 ## CanvasDirection
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 | 名称        | 描述             |
 | -------- | -------------- |
 | inherit | 继承canvas组件已设定的文本方向。 |
@@ -2941,16 +2846,12 @@ struct CanvasExample {
 
 ## CanvasFillRule
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 | 名称        | 描述             |
 | -------- | -------------- |
 | evenodd  | 奇偶规则。 |
 | nonzero   | 非零规则。 |
 
 ## CanvasLineCap
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 | 名称        | 描述             |
 | -------- | -------------- |
@@ -2960,8 +2861,6 @@ struct CanvasExample {
 
 ## CanvasLineJoin
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 | 名称        | 描述             |
 | -------- | -------------- |
 | bevel  | 在线段相连处使用三角形为底填充， 每个部分矩形拐角独立。 |
@@ -2969,8 +2868,6 @@ struct CanvasExample {
 | round   | 在线段相连处绘制一个扇形，扇形的圆角半径是线段的宽度。 |
 
 ## CanvasTextAlign
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 | 名称        | 描述             |
 | -------- | -------------- |
@@ -2982,8 +2879,6 @@ struct CanvasExample {
 
 ## CanvasTextBaseline
 
-从API version 9开始，该接口支持在ArkTS卡片中使用。
-
 | 名称        | 描述             |
 | -------- | -------------- |
 | alphabetic  | 文本基线是标准的字母基线。 |
@@ -2994,8 +2889,6 @@ struct CanvasExample {
 | top   | 文本基线在文本块的顶部。 |
 
 ## ImageSmoothingQuality
-
-从API version 9开始，该接口支持在ArkTS卡片中使用。
 
 | 名称        | 描述             |
 | -------- | -------------- |

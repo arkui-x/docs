@@ -12,7 +12,7 @@ ArkUI is a declarative UI development framework for building distributed applica
 
 ### ArkUI-X
 
-ArkUI-X is a cross-platform framework that extends ArkUI to multiple OS platforms – OpenHarmony, Android, and iOS, with more to come. With ArkUI-X, you can use a set of main code to develop high-performance applications supporting multiple platforms.
+ArkUI-X is a cross-platform framework that extends ArkUI to multiple OS platforms – HarmonyOS, Android, and iOS, with more to come. With ArkUI-X, you can use a set of main code to develop high-performance applications supporting multiple platforms.
 
 
 ## Development Tools
