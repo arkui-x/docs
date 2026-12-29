@@ -264,7 +264,7 @@ public class EntryEntryAbilityActivity extends StageActivity {
     protected void onCreate(Bundle savedInstanceState) {
         setInstanceName("com.xxx.xxx:entry:EntryAbility:");
         super.onCreate(savedInstanceState);
-        ...//其它功能代码
+        ...//其他功能代码
         //PlatformViewFactory实例对象创建并注册
         MyPlatformViewFactory platformViewFactory = new MyPlatformViewFactory();
         platformViewFactory.setContext(this);
