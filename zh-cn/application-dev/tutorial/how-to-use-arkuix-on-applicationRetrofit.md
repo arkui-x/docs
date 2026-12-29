@@ -27,13 +27,13 @@
 
 ### 第一部分：**产品定制层**（products）
 
-&emsp;&emsp;由于不同操作系统之间的**数据平台差异**等客观原因，部分功能基于各平台的独特能力来实现不可避免。基于此，在products层，建议开发者建立两个module，分别命名为HarmonyOS和arkuix。在不同的hap包中集成对应的独特功能模块，最终编译成独立的hap包，以此实现功能隔离的效果。<br>
+&emsp;&emsp;由于不同操作系统之间的**数据平台差异**等客观原因，部分功能基于各平台的独特能力来实现不可避免。基于此，在products层，建议开发者建立两个module，分别命名为harmonyos和arkuix。在不同的hap包中集成对应的独特功能模块，最终编译成独立的hap包，以此实现功能隔离的效果。<br>
 
 &emsp;&emsp;当然，倘若在app的实际开发进程中确定所有功能在三端应用时均可实现，也就是不需要考虑平台差异性问题，可以直接采用单hap设计。开发者需要根据实际开发状况进行全面综合的考量。<br>
 
 | module    | **编译产物：hap包** | **运行设备平台/系统能力支持** |
 | --------- | ------------------- | ----------------------------- |
-| HarmonyOS | harmonyos.hap       | HarmonyOS Next                |
+| harmonyos | harmonyos.hap       | HarmonyOS Next                |
 | arkuix    | arkuix.hap          | Android                       |
 | arkuix    | arkuix.hap          | iOS                           |
 
@@ -634,7 +634,7 @@ export { splashImages } from './src/main/ets/viewmodel/SplashModel';
 
 
 
-arkuix和HarmonyOS使用时添加对模块main的依赖，即可访问数据。
+arkuix和harmonyos使用时添加对模块main的依赖，即可访问数据。
 
 ```json
 // OxHornCampus\products\phone\arkuix\oh-package.json5
@@ -662,15 +662,15 @@ arkuix和HarmonyOS使用时添加对模块main的依赖，即可访问数据。
 
 ###  Products差异性性拆分
 
-&emsp;&emsp;以[鸿蒙世界](https://gitcode.com/arkui-x/samples/tree/master/CodeLab/HMOSWorld)为例，HarmonyOS Next设备上应用持有5个tab页，其中 tabs“溪村挑战赛” 使用了HarmonyOS的独有能力进行UI设计。由于无法通过Bridge实现跨平台改造，因此需要在Android/iOS平台部署时删除该tab页相关元素，同时相关数据结构等根据平台独立设计，分别存放于harmonyos.hap 和 arkuix.hap。
+&emsp;&emsp;以[鸿蒙世界](https://gitcode.com/arkui-x/samples/tree/master/CodeLab/HMOSWorld)为例，HarmonyOS Next设备上应用持有5个tab页，其中 tabs“溪村挑战赛” 使用了harmonyos的独有能力进行UI设计。由于无法通过Bridge实现跨平台改造，因此需要在Android/iOS平台部署时删除该tab页相关元素，同时相关数据结构等根据平台独立设计，分别存放于harmonyos.hap 和 arkuix.hap。
 
-&emsp;&emsp;arkuix侧不存在“CHALLENGE”数据项。HarmonyOS侧存在“CHALLENGE”数据项。
+&emsp;&emsp;arkuix侧不存在“CHALLENGE”数据项。harmonyos侧存在“CHALLENGE”数据项。
 
 <img src=".\figures\ApplicationRetrofit_image_003.png" />
 
 最终实现效果
 
-| HarmonyOS包展示效果，存在tab页“溪村挑战赛”                | arkuix包展示效果，没有tab页“溪村挑战赛”                   |
+| harmonyos包展示效果，存在tab页“溪村挑战赛”                | arkuix包展示效果，没有tab页“溪村挑战赛”                   |
 | --------------------------------------------------------- | --------------------------------------------------------- |
 | <img src=".\figures\ApplicationRetrofit_image_004.jpg" /> | <img src=".\figures\ApplicationRetrofit_image_005.jpg" /> |
 |                                                           |                                                           |
