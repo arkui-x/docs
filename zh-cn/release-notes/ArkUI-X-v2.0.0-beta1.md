@@ -61,7 +61,7 @@ ArkUI-X 2.0.0 Beta1版配套OpenHarmony API 12 Beta1，新增适配部分API 12�
 
 ### 前提条件
 
-1. 注册GitCode帐号。
+1. 注册GitCode账号。
 
 2. 注册GitCode SSH公钥，请参考[GitCode帮助中心](https://docs.gitcode.com/docs/help/home/user_center/security_management/ssh)。
 

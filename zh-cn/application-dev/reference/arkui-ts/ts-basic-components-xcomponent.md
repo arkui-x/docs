@@ -41,7 +41,7 @@ XComponent(value: {id: string, type: string, libraryname?: string, controller?: 
 | 参数名      | 参数类型                                      | 必填 | 描述                                                         |
 | ----------- | --------------------------------------------- | ---- | ------------------------------------------------------------ |
 | id          | string                                        | 是   | 组件的唯一标识，支持最大的字符串长度128。                    |
-| type        | string                                        | 是   | 用于指定XComponent组件类型，可选值仅有两个为：<br/>-"surface"：用于EGL/OpenGLES和媒体数据写入，开发者定制的绘制内容单独展示到屏幕上。<br/>-"component"<sup>9+</sup> ：XComponent将变成一个容器组件，并可在其中执行非UI逻辑以动态加载显示内容。<br/>其它值均会被视为"surface"类型 |
+| type        | string                                        | 是   | 用于指定XComponent组件类型，可选值仅有两个为：<br/>-"surface"：用于EGL/OpenGLES和媒体数据写入，开发者定制的绘制内容单独展示到屏幕上。<br/>-"component"<sup>9+</sup> ：XComponent将变成一个容器组件，并可在其中执行非UI逻辑以动态加载显示内容。<br/>其他值均会被视为"surface"类型 |
 | libraryname | string                                        | 否   | 应用Native层编译输出动态库名称，仅XComponent类型为"surface"时有效。 |
 | controller  | [XComponentcontroller](#xcomponentcontroller) | 否   | 给组件绑定一个控制器，通过控制器调用组件方法，仅XComponent类型为"surface"时有效。 |
 
@@ -74,8 +74,8 @@ XComponent(value: {id: string, type: XComponentType, libraryname?: string, contr
 | 名称                             | 描述                                                         | Android平台 | iOS平台 |
 | -------------------------------- | ------------------------------------------------------------ | ----------- | ------- |
 | SURFACE                          | 用于EGL/OpenGLES和媒体数据写入，开发者定制的绘制内容单独展示到屏幕上。 | 支持        | 支持    |
-| COMPONENT<sup>(deprecated)</sup> | XComponent将变成一个容器组件，并可在其中执行非UI逻辑以动态加载显示内容。<br/>**说明：**<br/>从API version 12 开始，该接口废弃，建议使用其它容器组件替代。 | 不支持      | 不支持  |
-| TEXTURE<sup>23+</sup>            | 用于EGL/OpenGLES和媒体数据写入，开发者定制的绘制内容将与XComponent组件的内容合成后展示到屏幕上。<br/>1、保持帧同步，保持在同一帧将图形处理器(GPU)纹理和ArkUI其它的绘制指令统一发给渲染服务(RenderService)。<br/>2、动效和系统组件统一。<br/>3、走图形处理器(GPU)合成，相比surface可能走显示子系统(DSS)功耗更高。 | 支持        | 支持    |
+| COMPONENT<sup>(deprecated)</sup> | XComponent将变成一个容器组件，并可在其中执行非UI逻辑以动态加载显示内容。<br/>**说明：**<br/>从API version 12 开始，该接口废弃，建议使用其他容器组件替代。 | 不支持      | 不支持  |
+| TEXTURE<sup>23+</sup>            | 用于EGL/OpenGLES和媒体数据写入，开发者定制的绘制内容将与XComponent组件的内容合成后展示到屏幕上。<br/>1、保持帧同步，保持在同一帧将图形处理器(GPU)纹理和ArkUI其他的绘制指令统一发给渲染服务(RenderService)。<br/>2、动效和系统组件统一。<br/>3、走图形处理器(GPU)合成，相比surface可能走显示子系统(DSS)功耗更高。 | 支持        | 支持    |
 
 > **说明**：
 >
@@ -93,7 +93,7 @@ XComponent(value: {id: string, type: XComponentType, libraryname?: string, contr
   >
   > 对于TEXTURE和SURFACE类型的XComponent组件，当不设置[renderFit](ts-universal-attributes-renderfit.md)属性时，取默认值为RenderFit.RESIZE_FILL。
   >
-  > 对于SURFACE类型的XComponent组件，当组件背景色为不透明的纯黑色时，其[renderFit](ts-universal-attributes-renderfit.md)通用属性仅支持设置为RenderFit.RESIZE_FILL，不推荐设置为其它的RenderFit枚举值。
+  > 对于SURFACE类型的XComponent组件，当组件背景色为不透明的纯黑色时，其[renderFit](ts-universal-attributes-renderfit.md)通用属性仅支持设置为RenderFit.RESIZE_FILL，不推荐设置为其他的RenderFit枚举值。
 
 
 ## 事件

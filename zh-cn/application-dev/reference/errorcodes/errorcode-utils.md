@@ -72,7 +72,7 @@ Worker instance is not running.
 
 **可能原因**
 
-当调用接口时，Worker实例化对象已经被销毁，或正在被销毁。
+当调用接口时，Worker实例化对象已被销毁或正在销毁。
 
 **处理步骤**
 

@@ -125,7 +125,7 @@ export default class EntryAbility extends UIAbility {
 
 **变更原因**
 
-新版本下默认设置Android侧页面为全屏模式，其它非ArkUI页面受此影响，需要单独设置避让区。
+新版本下默认设置Android侧页面为全屏模式，其他非ArkUI页面受此影响，需要单独设置避让区。
 
 **变更影响**
 

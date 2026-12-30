@@ -288,7 +288,7 @@ let b = new B();
 ```
 
 
-## Sendable class和Sendable function不能使用除了\@Sendable的其它装饰器
+## Sendable class和Sendable function不能使用除了\@Sendable的其他装饰器
 
 如果类装饰器定义在ts文件中，产生修改类的布局的行为，那么会造成运行时的错误。
 

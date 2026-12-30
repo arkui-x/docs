@@ -80,7 +80,7 @@ struct HyperlinkExample {
 
 Hyperlink的跳转功能实际依赖系统平台（OH、Android、iOS）的隐式跳转能力。不同系统平台的隐式跳转能力的差异性导致Hyperlink组件的跳转行为存在三端（OH、Android、iOS）不一致现象。具体体现在如下方面：<br>
 
-- 设置相同的address，Hyperlink成功跳转至其它应用后，发现打开的应用不一致。<br>
+- 设置相同的address，Hyperlink成功跳转至其他应用后，发现打开的应用不一致。<br>
 
   Hyperlink跳转功能基于隐式跳转能力，重点在于设置行为意图，由系统解析并挑选合适的应用执行。不同系统的系统行为存在差异；同系统下，不同厂商、不同型号的真机设备的应用列表必然存在差异性。导致系统的选择也必然存在差异。<br>
 

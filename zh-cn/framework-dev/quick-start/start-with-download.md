@@ -10,7 +10,7 @@ ArkUI-X主库地址：[https://gitcode.com/arkui-x](https://gitcode.com/arkui-x)
 
 ## 前提条件
 
-1. 注册GitCode帐号。
+1. 注册GitCode账号。
 
 2. 注册GitCode SSH公钥，请参考[GitCode帮助中心](https://docs.gitcode.com/docs/help/home/user_center/security_management/ssh/)。
 

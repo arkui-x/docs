@@ -8,7 +8,7 @@ Sendable对象为可共享的，其跨线程前后指向同一个JS对象，如�
 
 ![sendable](figures/zh-cn_sendable.png)
 
-与其它ArkTS对象不一样的是，符合Sendable协议的数据对象在运行时必须是类型固定的对象。
+与其他ArkTS对象不一样的是，符合Sendable协议的数据对象在运行时必须是类型固定的对象。
 
 当多个并发实例尝试同时更新Sendable数据时，会发生数据竞争，例如[ArkTS共享容器](arkts-collections-introduction.md)的多线程操作。因此，ArkTS提供了[异步锁](arkts-async-lock-introduction.md)的机制来避免不同并发实例间的数据竞争。同时，还可以通过[对象冻结接口](sendable-freeze.md)冻结对象，将其变为只读对象，就可以不用考虑数据的竞争问题。
 

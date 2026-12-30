@@ -2438,13 +2438,13 @@ static getType(char: string): string
 | U_LOWERCASE_LETTER | U_LOWERCASE_LETTER | 表示小写字母。  |
 | U_TITLECASE_LETTER | U_TITLECASE_LETTER | 表示首字母大写。 |
 | U_MODIFIER_LETTER | U_MODIFIER_LETTER | 表示字母修饰符。 |
-| U_OTHER_LETTER | U_OTHER_LETTER | 表示其它字母，不属于大写字母、小写字母、首字母大写或修饰符字母的字母。 |
+| U_OTHER_LETTER | U_OTHER_LETTER | 表示其他字母，不属于大写字母、小写字母、首字母大写或修饰符字母的字母。 |
 | U_NON_SPACING_MARK | U_NON_SPACING_MARK | 表示非间距标记，如重音符号'，变音符号#。 |
-| U_ENCLOSING_MARK | U_ENCLOSING_MARK | 表示封闭标记和能围住其它字符的标记，如圆圈、方框等。 |
+| U_ENCLOSING_MARK | U_ENCLOSING_MARK | 表示封闭标记和能围住其他字符的标记，如圆圈、方框等。 |
 | U_COMBINING_SPACING_MARK | U_COMBINING_SPACING_MARK | 表示间距标记，如元音符号[ ]。 |
 | U_DECIMAL_DIGIT_NUMBER | U_DECIMAL_DIGIT_NUMBER | 表示十进制数字。 |
 | U_LETTER_NUMBER | U_LETTER_NUMBER | 表示字母数字，罗马数字。 |
-| U_OTHER_NUMBER | U_OTHER_NUMBER | 表示其它作为加密符号和记号的数字，非阿拉伯数字的数字表示符，如@、#、（1）、①等。 |
+| U_OTHER_NUMBER | U_OTHER_NUMBER | 表示其他作为加密符号和记号的数字，非阿拉伯数字的数字表示符，如@、#、（1）、①等。 |
 | U_SPACE_SEPARATOR | U_SPACE_SEPARATOR | 表示空白分隔符，如空格符、不间断空格、固定宽度的空白符。 |
 | U_LINE_SEPARATOR | U_LINE_SEPARATOR | 表示行分隔符。|
 | U_PARAGRAPH_SEPARATOR | U_PARAGRAPH_SEPARATOR | 表示段落分割符。 |
@@ -2462,7 +2462,7 @@ static getType(char: string): string
 | U_MATH_SYMBOL | U_MATH_SYMBOL | 表示数学符号。 |
 | U_CURRENCY_SYMBOL | U_CURRENCY_SYMBOL | 表示货币符号。 |
 | U_MODIFIER_SYMBOL | U_MODIFIER_SYMBOL | 表示修饰符号。 |
-| U_OTHER_SYMBOL | U_OTHER_SYMBOL | 表示其它符号。 |
+| U_OTHER_SYMBOL | U_OTHER_SYMBOL | 表示其他符号。 |
 
 **示例：**
   ```ts

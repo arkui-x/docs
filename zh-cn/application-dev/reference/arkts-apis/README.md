@@ -55,7 +55,7 @@
     - [@ohos.util.Vector (线性容器Vector)](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/reference/apis-arkts/js-apis-vector.md)
 - 错误码<!--arkts-arkts-errcode-->
   - [语言基础类库错误码](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/reference/apis-arkts/errorcode-utils.md)
-  - [Typescript Compiler错误码](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/reference/apis-arkts/errorcode-tsc.md)
+  - [TypeScript Compiler错误码](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/reference/apis-arkts/errorcode-tsc.md)
   - [编译工具链错误码](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/reference/apis-arkts/errorcode-ets-loader.md)
   - [Es2abc编译器错误码](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/reference/apis-arkts/errorcode-es2abc.md)
   - [源码混淆错误码](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/reference/apis-arkts/errorcode-source-obfuscation.md)

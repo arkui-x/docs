@@ -16,7 +16,7 @@
 
 - 变更前：`setPreferredOrientation` 接口未明确限定调用窗口类型。
 
-- 变更后：从 API version 26.0.1 开始，`setPreferredOrientation` 接口仅对应用主窗口生效，其它窗口类型均不生效。
+- 变更后：从 API version 26.0.1 开始，`setPreferredOrientation` 接口仅对应用主窗口生效，其他窗口类型均不生效。
 
 **起始 API Level**
 
@@ -32,7 +32,7 @@
 
 **适配指导**
 
-应用请在主窗口对象上调用 `setPreferredOrientation` 设置显示方向。其它窗口调用该接口不生效。
+应用请在主窗口对象上调用 `setPreferredOrientation` 设置显示方向。其他窗口调用该接口不生效。
 
 以下示例使用 Promise 方式调用 `setPreferredOrientation`。
 

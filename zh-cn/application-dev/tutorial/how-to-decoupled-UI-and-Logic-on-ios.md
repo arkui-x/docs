@@ -302,7 +302,7 @@ ArkTS侧部分API在调用时需要用到UIAbility组件的上下文信息，而
 
 2. ArkTS侧：如使用接口[loadModule](../reference/arkui-for-ios/StageApplication.md#loadmodule)，需要开发者在ArkTS侧继承[ModuleLoader](../reference/apis/js-apis-ModuleLoader.md)后实现自定义的实例类 "MyModuleLoader"（自定义实例class的类名可以由开发者自行定义，这里方便文档描述使用MyModuleLoader作为自定义实例class类名进行描述）。<br>
 
-   - MyModuleLoader代码所在的实际文件（MyModuleLoader.ets）：文件后缀必须为"ets"，**禁止使用其它后缀名**。<br>
+   - MyModuleLoader代码所在的实际文件（MyModuleLoader.ets）：文件后缀必须为"ets"，**禁止使用其他后缀名**。<br>
    - MyModuleLoader代码所在的实际文件（MyModuleLoader.ets）：文件必须位于工程 `ets`目录下（即 `{应用工程}/{Hap模块}/src/main/ets`）。<br>允许存放在 `ets`目录的**任意子目录**中（例如 `ets/subdir/MyModuleLoader.ets`或 `ets/utils/MyModuleLoader.ets`等均符合要求）。<br>**禁止存放在 `ets`目录之外**。<br>
 
 3. iOS侧：[loadModule](../reference/arkui-for-ios/StageApplication.md#loadmodule)接口的entryFile参数，该参数是ArkTS侧`MyModuleLoader.ets`的相对路径（相对于工程中ets目录）。<br>

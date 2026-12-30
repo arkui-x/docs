@@ -10,7 +10,7 @@
 
 **描述：**
 
-加载指定的UIAbility。UIAbility加载完成后仅会触发其回调函数[onCreate](../apis/js-apis-app-ability-uiAbility.md#uiabilityoncreate)，不会触发其它生命周期回调函数。
+加载指定的UIAbility。UIAbility加载完成后仅会触发其回调函数[onCreate](../apis/js-apis-app-ability-uiAbility.md#uiabilityoncreate)，不会触发其他生命周期回调函数。
 
 **参数：** 
 
@@ -41,7 +41,7 @@
 
 **描述：**
 
-取消已经加载的指定的UIAbility。UIAbility销毁完成后仅会触发其回调函数[onWindowStageDestroy](../apis/js-apis-app-ability-uiAbility.md#uiabilityonwindowstagedestroy)、[onDestroy](../apis/js-apis-app-ability-uiAbility.md#uiabilityondestroy)，不会触发其它生命周期回调函数。
+取消已经加载的指定的UIAbility。UIAbility销毁完成后仅会触发其回调函数[onWindowStageDestroy](../apis/js-apis-app-ability-uiAbility.md#uiabilityonwindowstagedestroy)、[onDestroy](../apis/js-apis-app-ability-uiAbility.md#uiabilityondestroy)，不会触发其他生命周期回调函数。
 
 **参数：** 
 
